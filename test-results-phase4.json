@@ -1,0 +1,219 @@
+{
+  "routingTests": [
+    {
+      "id": 1,
+      "status": "PASS",
+      "query": "What are your store hours?",
+      "decision": {
+        "category": "simple_faq",
+        "channel": "ai_direct",
+        "confidence": 1,
+        "urgency": "low",
+        "reasoning": "Category: simple_faq | Urgency: low | Complexity: simple | KB Confidence: 250% | Intent Confidence: 90% | → Routed to: ai_direct",
+        "suggestedAction": "AI handles directly",
+        "requiresEscalation": false,
+        "estimatedHandlingTime": 5
+      }
+    },
+    {
+      "id": 2,
+      "status": "PASS",
+      "query": "Do you have RTX 4090 in stock?",
+      "decision": {
+        "category": "product_inquiry",
+        "channel": "ai_direct",
+        "confidence": 0.7,
+        "urgency": "low",
+        "reasoning": "Category: product_inquiry | Urgency: low | Complexity: moderate | Intent Confidence: 80% | → Routed to: ai_direct",
+        "suggestedAction": "AI handles directly",
+        "requiresEscalation": false,
+        "estimatedHandlingTime": 15
+      }
+    },
+    {
+      "id": 3,
+      "status": "FAIL",
+      "query": "My laptop is not working at all!",
+      "expected": {
+        "category": "technical_support",
+        "channel": "human_priority",
+        "urgency": "high",
+        "escalation": true
+      },
+      "got": {
+        "category": "complaint",
+        "channel": "human_priority",
+        "confidence": 0.5,
+        "urgency": "high",
+        "reasoning": "Category: complaint | Urgency: high | Complexity: moderate | Intent Confidence: 70% | → Routed to: human_priority",
+        "suggestedAction": "Escalate to human agent immediately",
+        "requiresEscalation": true,
+        "estimatedHandlingTime": 37.5
+      }
+    },
+    {
+      "id": 4,
+      "status": "PASS",
+      "query": "URGENT! I need this fixed NOW!",
+      "decision": {
+        "category": "urgent_issue",
+        "channel": "human_priority",
+        "confidence": 0.5,
+        "urgency": "critical",
+        "reasoning": "Category: urgent_issue | Urgency: critical | Complexity: moderate | Intent Confidence: 60% | → Routed to: human_priority",
+        "suggestedAction": "Escalate to human agent immediately",
+        "requiresEscalation": true,
+        "estimatedHandlingTime": 7.5
+      }
+    },
+    {
+      "id": 5,
+      "status": "PASS",
+      "query": "This is unacceptable! Worst service ever!",
+      "decision": {
+        "category": "complaint",
+        "channel": "human_priority",
+        "confidence": 0.5,
+        "urgency": "high",
+        "reasoning": "Category: complaint | Urgency: high | Complexity: moderate | Intent Confidence: 70% | → Routed to: human_priority",
+        "suggestedAction": "Escalate to human agent immediately",
+        "requiresEscalation": true,
+        "estimatedHandlingTime": 37.5
+      }
+    },
+    {
+      "id": 6,
+      "status": "PASS",
+      "query": "I need advice on building a gaming setup for my son. What would you recommend considering he plays competitive games and I have a budget around 2000 OMR?",
+      "decision": {
+        "category": "sales_consultation",
+        "channel": "human_queue",
+        "confidence": 0.5,
+        "urgency": "low",
+        "reasoning": "Category: sales_consultation | Urgency: low | Complexity: moderate | Intent Confidence: 60% | → Routed to: human_queue",
+        "suggestedAction": "Add to human agent queue",
+        "requiresEscalation": true,
+        "estimatedHandlingTime": 45
+      }
+    },
+    {
+      "id": 7,
+      "status": "PASS",
+      "query": "Where is my order? I ordered 3 days ago.",
+      "decision": {
+        "category": "order_management",
+        "channel": "ai_assisted",
+        "confidence": 0.5,
+        "urgency": "medium",
+        "reasoning": "Category: order_management | Urgency: medium | Complexity: moderate | Intent Confidence: 70% | → Routed to: ai_assisted",
+        "suggestedAction": "AI responds with human review option",
+        "requiresEscalation": false,
+        "estimatedHandlingTime": 22.5
+      }
+    },
+    {
+      "id": 8,
+      "status": "FAIL",
+      "query": "Hi there!",
+      "expected": {
+        "category": "general_chat",
+        "channel": "ai_direct",
+        "urgency": "low",
+        "escalation": false
+      },
+      "got": {
+        "category": "general_chat",
+        "channel": "ai_direct",
+        "confidence": 0.7,
+        "urgency": "medium",
+        "reasoning": "Category: general_chat | Urgency: medium | Complexity: moderate | Intent Confidence: 90% | → Routed to: ai_direct",
+        "suggestedAction": "AI handles directly",
+        "requiresEscalation": false,
+        "estimatedHandlingTime": 7.5
+      }
+    },
+    {
+      "id": 9,
+      "status": "PASS",
+      "query": "عاجل! الجهاز خربان",
+      "decision": {
+        "category": "urgent_issue",
+        "channel": "human_priority",
+        "confidence": 0.5,
+        "urgency": "critical",
+        "reasoning": "Category: urgent_issue | Urgency: critical | Complexity: moderate | Intent Confidence: 70% | → Routed to: human_priority",
+        "suggestedAction": "Escalate to human agent immediately",
+        "requiresEscalation": true,
+        "estimatedHandlingTime": 7.5
+      }
+    },
+    {
+      "id": 10,
+      "status": "PASS",
+      "query": "Can you help me fix the screen error?",
+      "decision": {
+        "category": "technical_support",
+        "channel": "ai_assisted",
+        "confidence": 0.5,
+        "urgency": "medium",
+        "reasoning": "Category: technical_support | Urgency: medium | Complexity: moderate | Intent Confidence: 60% | → Routed to: ai_assisted",
+        "suggestedAction": "AI responds with human review option",
+        "requiresEscalation": false,
+        "estimatedHandlingTime": 30
+      }
+    }
+  ],
+  "escalationTests": [
+    {
+      "scenario": "High priority complaint in English",
+      "status": "PASS",
+      "handoff": {
+        "toCustomer": "I understand this is urgent. Let me connect you with one of our specialists who can help you right away. Please hold for a moment...",
+        "toAgent": "=== ESCALATION BRIEFING ===\nID: ESC-1761997337800-m438duidt\nPriority: HIGH\nCategory: complaint\nUrgency: high\nReason: High priority complaint in English\n\nCONVERSATION CONTEXT:\nSession: 0 minutes\nMessages: 0\nTopics: 0\nSentiment: neutral\n\nROUTING DECISION:\nTest scenario: High priority complaint in English\n\nCustomer Sentiment: NEUTRAL",
+        "priority": "high",
+        "suggestedActions": [
+          "Respond within 2 minutes",
+          "Prioritize resolution over documentation",
+          "Acknowledge the issue and apologize",
+          "Offer concrete solution or compensation",
+          "Follow up after resolution"
+        ]
+      }
+    },
+    {
+      "scenario": "Critical technical issue in Arabic",
+      "status": "PASS",
+      "handoff": {
+        "toCustomer": "I understand this is urgent. Let me connect you with one of our specialists who can help you right away. Please hold for a moment...",
+        "toAgent": "=== ESCALATION BRIEFING ===\nID: ESC-1761997337801-c0ckjxahc\nPriority: CRITICAL\nCategory: technical_support\nUrgency: critical\nReason: Critical technical issue in Arabic\n\nCONVERSATION CONTEXT:\nSession: 0 minutes\nMessages: 0\nTopics: 0\nSentiment: neutral\n\nROUTING DECISION:\nTest scenario: Critical technical issue in Arabic\n\nCustomer Sentiment: NEUTRAL",
+        "priority": "critical",
+        "suggestedActions": [
+          "Respond within 2 minutes",
+          "Prioritize resolution over documentation",
+          "Ask for specific error details",
+          "Check warranty status",
+          "Offer remote assistance if applicable"
+        ]
+      }
+    },
+    {
+      "scenario": "Complex sales consultation",
+      "status": "PASS",
+      "handoff": {
+        "toCustomer": "This requires detailed consultation. Let me connect you with one of our sales specialists who can provide expert guidance tailored to your needs.",
+        "toAgent": "=== ESCALATION BRIEFING ===\nID: ESC-1761997337802-qwwf8xoqo\nPriority: MEDIUM\nCategory: sales_consultation\nUrgency: medium\nReason: Complex sales consultation\n\nCONVERSATION CONTEXT:\nSession: 0 minutes\nMessages: 0\nTopics: 0\nSentiment: neutral\n\nROUTING DECISION:\nTest scenario: Complex sales consultation\n\nCustomer Sentiment: NEUTRAL",
+        "priority": "medium",
+        "suggestedActions": [
+          "Understand customer requirements thoroughly",
+          "Provide multiple options with comparisons",
+          "Discuss budget and financing options"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "passedTests": 8,
+    "failedTests": 2,
+    "successRate": 80
+  }
+}

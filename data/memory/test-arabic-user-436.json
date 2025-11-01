@@ -1,0 +1,41 @@
+{
+  "userId": "test-arabic-user-436",
+  "conversationCount": 3,
+  "lastInteraction": "2025-10-16T10:32:12.502Z",
+  "topics": [],
+  "personalInfo": {},
+  "preferences": {},
+  "recentMessages": [
+    {
+      "role": "user",
+      "content": "مرحبا كيف حالك؟",
+      "timestamp": "2025-10-16T10:32:09.619Z"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "timestamp": "2025-10-16T10:32:10.554Z"
+    },
+    {
+      "role": "user",
+      "content": "ممكن تخبرني شوي عن المحل؟",
+      "timestamp": "2025-10-16T10:32:11.072Z"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "timestamp": "2025-10-16T10:32:11.591Z"
+    },
+    {
+      "role": "user",
+      "content": "انت من وين في عمان؟",
+      "timestamp": "2025-10-16T10:32:12.099Z"
+    },
+    {
+      "role": "assistant",
+      "content": "أنا من مسقط",
+      "timestamp": "2025-10-16T10:32:12.502Z"
+    }
+  ],
+  "recentMessageCount": 6
+}

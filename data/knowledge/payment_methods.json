@@ -1,0 +1,70 @@
+{
+  "accepted_payments": {
+    "cash": {
+      "available": true,
+      "description": "Cash payment at store or on delivery"
+    },
+    "credit_card": {
+      "available": true,
+      "types": ["Visa", "MasterCard", "American Express"],
+      "description": "All major credit cards accepted"
+    },
+    "debit_card": {
+      "available": true,
+      "description": "Local and international debit cards"
+    },
+    "bank_transfer": {
+      "available": true,
+      "banks": ["Bank Muscat", "NBO", "Bank Dhofar", "Sohar Bank"],
+      "description": "Direct bank transfer available"
+    },
+    "digital_wallets": {
+      "available": false,
+      "coming_soon": true,
+      "planned": ["Apple Pay", "Google Pay"]
+    }
+  },
+  "financing": {
+    "available": true,
+    "provider": "Tasjeel Finance",
+    "terms": "0% interest for 3 months on purchases over 300 OMR",
+    "requirements": [
+      "Valid Omani ID or Resident Card",
+      "Salary certificate",
+      "Bank statement (last 3 months)",
+      "Minimum salary: 350 OMR"
+    ],
+    "approval_time": "Instant approval in store"
+  },
+  "installment_plans": {
+    "available": true,
+    "minimum_purchase": "200 OMR",
+    "plans": [
+      {
+        "duration": "3 months",
+        "interest": "0%",
+        "minimum": "200 OMR"
+      },
+      {
+        "duration": "6 months",
+        "interest": "2%",
+        "minimum": "500 OMR"
+      },
+      {
+        "duration": "12 months",
+        "interest": "5%",
+        "minimum": "1000 OMR"
+      }
+    ]
+  },
+  "corporate_accounts": {
+    "available": true,
+    "benefits": [
+      "30-day payment terms",
+      "Volume discounts",
+      "Dedicated account manager",
+      "Priority support"
+    ],
+    "requirements": "Valid CR and VAT certificate"
+  }
+}

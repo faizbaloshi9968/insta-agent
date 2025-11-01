@@ -1,0 +1,144 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "description": "Short follow-up asking about same product in different branch",
+      "passed": true,
+      "intent": "follow_up",
+      "confidence": 1,
+      "tone": "neutral",
+      "hasImplicitReference": true
+    },
+    {
+      "id": 2,
+      "description": "Implicit reference to previous product in new location",
+      "passed": false,
+      "intent": "inquiry",
+      "confidence": 0.42857142857142855,
+      "tone": "neutral",
+      "hasImplicitReference": true
+    },
+    {
+      "id": 3,
+      "description": "Contradicting or questioning information from social media",
+      "passed": false,
+      "intent": "availability_check",
+      "confidence": 0.5833333333333334,
+      "tone": "neutral",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 4,
+      "description": "Sarcastic response to unavailability",
+      "passed": true,
+      "intent": "sarcasm",
+      "confidence": 0.5833333333333334,
+      "tone": "sarcastic",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 5,
+      "description": "Seeking clarification about availability",
+      "passed": false,
+      "intent": "inquiry",
+      "confidence": 0.25,
+      "tone": "neutral",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 6,
+      "description": "Follow-up about different branch for same product",
+      "passed": true,
+      "intent": "follow_up",
+      "confidence": 0.6470588235294118,
+      "tone": "neutral",
+      "hasImplicitReference": true
+    },
+    {
+      "id": 7,
+      "description": "Short follow-up asking for price after availability",
+      "passed": false,
+      "intent": "follow_up",
+      "confidence": 0.4782608695652174,
+      "tone": "neutral",
+      "hasImplicitReference": true
+    },
+    {
+      "id": 8,
+      "description": "Sarcastic response to unhelpful answer",
+      "passed": true,
+      "intent": "sarcasm",
+      "confidence": 0.6666666666666666,
+      "tone": "sarcastic",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 9,
+      "description": "Contradiction with previous statement",
+      "passed": true,
+      "intent": "contradiction",
+      "confidence": 0.5,
+      "tone": "neutral",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 10,
+      "description": "Requesting explanation of previous response",
+      "passed": true,
+      "intent": "clarification",
+      "confidence": 0.5384615384615384,
+      "tone": "neutral",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 11,
+      "description": "Direct product availability question",
+      "passed": true,
+      "intent": "availability_check",
+      "confidence": 0.6363636363636364,
+      "tone": "neutral",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 12,
+      "description": "Price follow-up with implicit reference",
+      "passed": false,
+      "intent": "price_check",
+      "confidence": 0.5,
+      "tone": "neutral",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 13,
+      "description": "Asking about delivery after discussing price",
+      "passed": false,
+      "intent": "follow_up",
+      "confidence": 1,
+      "tone": "neutral",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 14,
+      "description": "Frustrated complaint about stock",
+      "passed": true,
+      "intent": "complaint",
+      "confidence": 0.6666666666666666,
+      "tone": "frustrated",
+      "hasImplicitReference": false
+    },
+    {
+      "id": 15,
+      "description": "English frustration about repeated unavailability",
+      "passed": true,
+      "intent": "complaint",
+      "confidence": 0.7777777777777778,
+      "tone": "frustrated",
+      "hasImplicitReference": false
+    }
+  ],
+  "summary": {
+    "passedTests": 9,
+    "failedTests": 6,
+    "successRate": 60
+  }
+}

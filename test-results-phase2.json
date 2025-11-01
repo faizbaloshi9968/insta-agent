@@ -1,0 +1,209 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "description": "Custom PC building inquiry",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 13.958797346140276,
+      "intent": "inquiry",
+      "response": "Yes! We offer custom PC building services. Tell us your budget and requirements.",
+      "traceback": "High KB confidence (1395.9%) - Using direct answer"
+    },
+    {
+      "id": 2,
+      "description": "Paraphrase of custom PC question",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 11.16703787691222,
+      "intent": "inquiry",
+      "response": "Yes! We offer custom PC building services. Tell us your budget and requirements.",
+      "traceback": "High KB confidence (1116.7%) - Using direct answer"
+    },
+    {
+      "id": 3,
+      "description": "Custom PC in Arabic",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 2.8695652173913047,
+      "intent": "inquiry",
+      "response": "نعم! نوفر خدمة تجميع الأجهزة المخصصة. خبرنا بميزانيتك ومتطلباتك.",
+      "traceback": "High KB confidence (287.0%) - Using direct answer"
+    },
+    {
+      "id": 4,
+      "description": "Store hours inquiry",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 8.375278407684165,
+      "intent": "inquiry",
+      "response": "We are open Sunday-Thursday 9AM-10PM, Friday 2PM-10PM, and Saturday 9AM-10PM.",
+      "traceback": "High KB confidence (837.5%) - Using direct answer"
+    },
+    {
+      "id": 5,
+      "description": "Paraphrase of hours question",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 5.58351893845611,
+      "intent": "inquiry",
+      "response": "We are open Sunday-Thursday 9AM-10PM, Friday 2PM-10PM, and Saturday 9AM-10PM.",
+      "traceback": "High KB confidence (558.4%) - Using direct answer"
+    },
+    {
+      "id": 6,
+      "description": "Store hours in Arabic",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 2.3529411764705883,
+      "intent": "inquiry",
+      "response": "نحن مفتوحون من الأحد-الخميس 9 صباحاً-10 مساءً، الجمعة 2-10 مساءً، والسبت 9 صباحاً-10 مساءً.",
+      "traceback": "High KB confidence (235.3%) - Using direct answer"
+    },
+    {
+      "id": 7,
+      "description": "Delivery inquiry",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 13.147867129923947,
+      "intent": "inquiry",
+      "response": "Yes, we offer same-day delivery in Muscat and next-day for other areas in Oman.",
+      "traceback": "High KB confidence (1314.8%) - Using direct answer"
+    },
+    {
+      "id": 8,
+      "description": "Shipping variation",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 2.791759469228055,
+      "intent": "inquiry",
+      "response": "Sure! Yes, we offer same-day delivery in Muscat and next-day for other areas in Oman.",
+      "traceback": "High KB confidence (279.2%) - Using direct answer"
+    },
+    {
+      "id": 9,
+      "description": "Delivery in Arabic",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 2.2784810126582276,
+      "intent": "inquiry",
+      "response": "نعم، نوفر توصيل نفس اليوم في مسقط واليوم التالي لباقي مناطق عمان.",
+      "traceback": "High KB confidence (227.8%) - Using direct answer"
+    },
+    {
+      "id": 10,
+      "description": "Contact information",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 5.58351893845611,
+      "intent": "inquiry",
+      "response": "You can reach us at +968 2444 5555 or email support@mobpc.om",
+      "traceback": "High KB confidence (558.4%) - Using direct answer"
+    },
+    {
+      "id": 11,
+      "description": "Phone number inquiry",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 5.58351893845611,
+      "intent": "inquiry",
+      "response": "You can reach us at +968 2444 5555 or email support@mobpc.om",
+      "traceback": "High KB confidence (558.4%) - Using direct answer"
+    },
+    {
+      "id": 12,
+      "description": "Contact in Arabic",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 3.8181818181818183,
+      "intent": "inquiry",
+      "response": "أعتذر عن الإزعاج. يمكنك التواصل معنا على +968 2444 5555 أو عبر البريد support@mobpc.om",
+      "traceback": "High KB confidence (381.8%) - Using direct answer"
+    },
+    {
+      "id": 13,
+      "description": "Branch location inquiry",
+      "passed": false,
+      "source": "knowledge_base",
+      "confidence": 0.5,
+      "intent": "inquiry",
+      "response": "All products come with manufacturer warranty. We provide full support during the warranty period.",
+      "traceback": "High KB confidence (50.0%) - Using direct answer"
+    },
+    {
+      "id": 14,
+      "description": "Branch location in Arabic",
+      "passed": false,
+      "source": "ai_generated",
+      "confidence": 0,
+      "intent": "inquiry",
+      "response": "",
+      "traceback": "No confident KB match - Requires AI generation"
+    },
+    {
+      "id": 15,
+      "description": "Warranty inquiry",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 16.75055681536833,
+      "intent": "inquiry",
+      "response": "All products come with manufacturer warranty. We provide full support during the warranty period.",
+      "traceback": "High KB confidence (1675.1%) - Using direct answer"
+    },
+    {
+      "id": 16,
+      "description": "Warranty paraphrase",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 13.958797346140274,
+      "intent": "inquiry",
+      "response": "All products come with manufacturer warranty. We provide full support during the warranty period.",
+      "traceback": "High KB confidence (1395.9%) - Using direct answer"
+    },
+    {
+      "id": 17,
+      "description": "Warranty in Arabic",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 1.5476190476190477,
+      "intent": "inquiry",
+      "response": "جميع المنتجات تأتي مع ضمان الشركة المصنعة. نوفر دعم كامل خلال فترة الضمان.",
+      "traceback": "High KB confidence (154.8%) - Using direct answer"
+    },
+    {
+      "id": 18,
+      "description": "Payment methods inquiry",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 16.75055681536833,
+      "intent": "inquiry",
+      "response": "We accept cash, credit cards, and bank transfers.",
+      "traceback": "High KB confidence (1675.1%) - Using direct answer"
+    },
+    {
+      "id": 19,
+      "description": "Payment method variation",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 11.16703787691222,
+      "intent": "inquiry",
+      "response": "We accept cash, credit cards, and bank transfers.",
+      "traceback": "High KB confidence (1116.7%) - Using direct answer"
+    },
+    {
+      "id": 20,
+      "description": "Technical support inquiry",
+      "passed": true,
+      "source": "knowledge_base",
+      "confidence": 4.197224577336219,
+      "intent": "inquiry",
+      "response": "All products come with manufacturer warranty. We provide full support during the warranty period.",
+      "traceback": "High KB confidence (419.7%) - Using direct answer"
+    }
+  ],
+  "summary": {
+    "passedTests": 18,
+    "failedTests": 2,
+    "successRate": 90
+  }
+}

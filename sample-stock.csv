@@ -1,0 +1,15 @@
+Product Name,Category,Stock,Price,SKU,Description
+RTX 4070 Graphics Card,Graphics Cards,5,620,GPU-RTX4070,NVIDIA RTX 4070 Gaming Graphics Card
+RTX 4060 Ti,Graphics Cards,8,520,GPU-RTX4060TI,NVIDIA RTX 4060 Ti 8GB
+Dell XPS 15 Laptop,Laptops,3,1250,LAP-DELL-XPS15,Dell XPS 15 - i7 13th Gen 16GB RAM
+HP ProBook 450 G9,Laptops,6,890,LAP-HP-PB450,HP ProBook 450 G9 - i5 12th Gen
+Lenovo ThinkPad E14,Laptops,4,780,LAP-LEN-TP-E14,Lenovo ThinkPad E14 Gen 4
+ASUS ROG Strix,Laptops,2,1650,LAP-ASUS-ROG,ASUS ROG Strix Gaming Laptop RTX 4060
+Gaming PC - RTX 4060,Desktop PCs,3,1450,PC-GAMING-4060,Custom Gaming PC with RTX 4060
+Logitech MX Master 3S,Accessories,15,85,ACC-LOG-MX3S,Logitech MX Master 3S Wireless Mouse
+Razer BlackWidow V3,Accessories,10,125,ACC-RAZ-BW-V3,Razer BlackWidow V3 Mechanical Keyboard
+"Samsung 27"" 4K Monitor",Monitors,7,450,MON-SAM-27-4K,Samsung 27 inch 4K UHD Monitor
+"LG 32"" Curved Gaming",Monitors,5,580,MON-LG-32-CURV,LG 32 inch Curved Gaming Monitor 165Hz
+Canon Pixma Printer,Printers,8,95,PRI-CAN-PIXMA,Canon Pixma All-in-One Printer
+Seagate 2TB External HDD,Storage,20,75,STO-SEA-2TB,Seagate 2TB External Hard Drive
+Kingston 1TB SSD,Storage,12,110,STO-KIN-1TB-SSD,Kingston NV2 1TB NVMe SSD

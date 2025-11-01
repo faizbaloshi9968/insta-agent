@@ -1,0 +1,107 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "description": "Product inquiry with follow-ups",
+      "passed": true,
+      "stats": {
+        "sessionAge": 1,
+        "messageCount": 5,
+        "topicsDiscussed": 4,
+        "sentiment": "neutral",
+        "isActive": true
+      },
+      "details": [
+        {
+          "turn": 3,
+          "message": "What about the prices?",
+          "followUpDetected": true,
+          "topicsTracked": 3
+        },
+        {
+          "turn": 5,
+          "message": "Do they come with warranty?",
+          "followUpDetected": false,
+          "topicsTracked": 4
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "description": "Branch location with delivery inquiry",
+      "passed": false,
+      "stats": {
+        "sessionAge": 1,
+        "messageCount": 5,
+        "topicsDiscussed": 1,
+        "sentiment": "neutral",
+        "isActive": true
+      },
+      "details": [
+        {
+          "turn": 3,
+          "message": "What are your working hours?",
+          "followUpDetected": false,
+          "topicsTracked": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "description": "Arabic conversation with topic tracking",
+      "passed": true,
+      "stats": {
+        "sessionAge": 1,
+        "messageCount": 5,
+        "topicsDiscussed": 3,
+        "sentiment": "neutral",
+        "isActive": true
+      },
+      "details": [
+        {
+          "turn": 3,
+          "message": "كم سعره؟",
+          "followUpDetected": false,
+          "topicsTracked": 2
+        },
+        {
+          "turn": 5,
+          "message": "والتوصيل؟",
+          "followUpDetected": true,
+          "topicsTracked": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "description": "Topic shift detection",
+      "passed": true,
+      "stats": {
+        "sessionAge": 1,
+        "messageCount": 4,
+        "topicsDiscussed": 4,
+        "sentiment": "neutral",
+        "isActive": true
+      },
+      "details": []
+    },
+    {
+      "id": 5,
+      "description": "Extended conversation (8+ messages)",
+      "passed": true,
+      "stats": {
+        "sessionAge": 1,
+        "messageCount": 9,
+        "topicsDiscussed": 3,
+        "sentiment": "neutral",
+        "isActive": true
+      },
+      "details": []
+    }
+  ],
+  "summary": {
+    "passedTests": 6,
+    "failedTests": 1,
+    "successRate": 85.71428571428571
+  }
+}

@@ -1,0 +1,11 @@
+SKU,Name,NameAr,Category,Brand,Price,Stock,Location,Specs,Warranty
+RTX5080-MSI,MSI RTX 5080 Gaming PC,كمبيوتر ألعاب MSI RTX 5080,Gaming PC,MSI,899,5,Muscat Main,Intel i5-14400F 16GB DDR5 1TB SSD,2 Years
+RTX5070-PNY,PNY RTX 5070 12GB,بطاقة رسومات PNY RTX 5070,Graphics Card,PNY,599,8,Muscat Main,12GB GDDR7 PCIe 5.0,2 Years
+MON-AOC27,AOC 27inch Gaming Monitor,شاشة ألعاب AOC 27,Monitor,AOC,149,12,Muscat Main,144Hz IPS 1ms HDR10,1 Year
+LAP-ASUS-TUF,ASUS TUF A15 Gaming Laptop,لابتوب ألعاب ASUS TUF,Laptop,ASUS,499,3,Muscat Main,Ryzen 7 RTX 3050 16GB 512GB SSD,2 Years
+CPU-I514400F,Intel Core i5-14400F,معالج Intel i5-14400F,Processor,Intel,89,15,Muscat Main,10 cores 4.7GHz,3 Years
+GPU-RTX5060,GIGABYTE RTX 5060 WINDFORCE,كرت شاشة RTX 5060,Graphics Card,GIGABYTE,399,7,Muscat Main,8GB GDDR7,2 Years
+RAM-DDR5-32,G.SKILL DDR5 32GB Kit,رام DDR5 32GB,Memory,G.SKILL,129,20,Muscat Main,6000MHz RGB,Lifetime
+SSD-1TB-GEN4,MSI SPATIUM M480 1TB,SSD 1TB Gen4,Storage,MSI,59,25,Muscat Main,7400MB/s Read Gen4,5 Years
+CASE-LIANLI,Lian Li O11 Dynamic,كيس Lian Li,Case,Lian Li,89,10,Muscat Main,Tempered Glass ATX,1 Year
+PSU-850W,CORSAIR RM850x,باور 850W,Power Supply,CORSAIR,79,18,Muscat Main,80+ Gold Modular,10 Years

@@ -1,0 +1,26 @@
+{
+  "totalResponses": 16,
+  "responsesWithIssues": 5,
+  "fixedResponses": 14,
+  "issuesByType": {
+    "dialect_inconsistency": 1,
+    "inappropriate_greeting": 4,
+    "ai_revealing": 1,
+    "other": 0
+  },
+  "mostCommonIssues": [
+    {
+      "phrase": "شخبارك",
+      "count": 4
+    },
+    {
+      "phrase": "المواصفات دي",
+      "count": 1
+    },
+    {
+      "phrase": "As an AI",
+      "count": 1
+    }
+  ],
+  "lastUpdated": 1760262811196
+}

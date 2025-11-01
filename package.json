@@ -1,0 +1,43 @@
+{
+  "name": "mobpc-management-system",
+  "version": "1.0.0",
+  "description": "MOBPC Instagram AI Chatbot and Inventory Management System",
+  "main": "mobpc.js",
+  "scripts": {
+    "start": "node mobpc.js",
+    "dev": "nodemon mobpc.js",
+    "client": "cd admin-dashboard && npm start",
+    "build": "cd admin-dashboard && npm run build",
+    "build:prod": "npm run build && npm run compile-ts",
+    "compile-ts": "tsc",
+    "prod": "npm run build:prod && NODE_ENV=production node mobpc.js",
+    "install-all": "npm install && cd admin-dashboard && npm install"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^4.11.3",
+    "@supabase/supabase-js": "^2.39.0",
+    "@types/express": "^5.0.3",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.7.2",
+    "@xenova/transformers": "^2.17.2",
+    "compromise": "^14.14.4",
+    "compromise-sentences": "^0.3.0",
+    "cors": "^2.8.5",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "instagram_mqtt": "^1.2.3",
+    "instagram-private-api": "^1.46.1",
+    "multer": "^1.4.5-lts.1",
+    "natural": "^8.1.0",
+    "node-fetch": "^2.7.0",
+    "openai": "^4.0.0",
+    "typescript": "^5.9.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}

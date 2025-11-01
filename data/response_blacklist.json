@@ -1,0 +1,126 @@
+{
+  "entries": {
+    "دي": {
+      "phrase": "دي",
+      "reason": "dialect_inconsistency",
+      "replacement": "هذي",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 3,
+      "severity": 2
+    },
+    "المواصفات دي": {
+      "phrase": "المواصفات دي",
+      "reason": "dialect_inconsistency",
+      "replacement": "المواصفات هذي",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 1,
+      "context": "في إجابة عن استفسار حول مواصفات الكمبيوتر",
+      "severity": 3
+    },
+    "ده": {
+      "phrase": "ده",
+      "reason": "dialect_inconsistency",
+      "replacement": "هذا",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 2,
+      "severity": 2
+    },
+    "عايز": {
+      "phrase": "عايز",
+      "reason": "dialect_inconsistency",
+      "replacement": "تريد",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 1,
+      "severity": 2
+    },
+    "شحالك؟": {
+      "phrase": "شحالك؟",
+      "reason": "inappropriate_greeting",
+      "replacement": "",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 5,
+      "context": "سؤال عن حال المستخدم في نهاية الرسالة",
+      "severity": 3
+    },
+    "شخبارك؟": {
+      "phrase": "شخبارك؟",
+      "reason": "inappropriate_greeting",
+      "replacement": "",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 3,
+      "context": "سؤال عن حال المستخدم وسط المحادثة",
+      "severity": 3
+    },
+    "كيف حالك؟": {
+      "phrase": "كيف حالك؟",
+      "reason": "inappropriate_greeting",
+      "replacement": "",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 2,
+      "severity": 2
+    },
+    "كما ذكرت سابقاً": {
+      "phrase": "كما ذكرت سابقاً",
+      "reason": "ai_revealing",
+      "replacement": "مثل ما قلت",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 1,
+      "severity": 2
+    },
+    "يمكنني مساعدتك": {
+      "phrase": "يمكنني مساعدتك",
+      "reason": "ai_revealing",
+      "replacement": "أقدر أساعدك",
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "occurrences": 2,
+      "severity": 2
+    },
+    "شخبارك": {
+      "phrase": "شخبارك",
+      "reason": "inappropriate_greeting",
+      "replacement": "",
+      "firstSeen": 1760176124710,
+      "lastSeen": 1760176124710,
+      "occurrences": 1,
+      "context": "سعر **RTX 5070** عندنا حالياً:\n🔹 **480 ريال عماني** (المودل القياسي من **MSI أو Gigabyte**)\n🔹 **510 ريال** (إذا تبي مودل **ASUS TUF** مع تبريد أفضل)\n\n**ملاحظة**:\n- السعر شامل الضريبة والتوصيل مجاني داخل مسقط.\n- المواصفات دي كاملة مع المعالج **Build** لو تبي.\n\nشخبارك؟ تبي تحجز واحد الآن ولا عندك استفسار آخر؟ 😊",
+      "severity": 2
+    },
+    "كمان": {
+        "phrase": "كمان",
+        "reason": "ai_revealing",
+        "replacement": "بعد",
+        "firstSeen": 1760176124710,
+        "lastSeen": 1760176124710,
+        "occurrences": 1,
+        "context": "سعر **RTX 5070** عندنا حالياً:\n🔹 **480 ريال عماني** (المودل القياسي من **MSI أو Gigabyte**)\n🔹 **510 ريال** (إذا تبي مودل **ASUS TUF** مع تبريد أفضل)\n\n**ملاحظة**:\n- السعر شامل الضريبة والتوصيل مجاني داخل مسقط.\n- المواصفات دي كاملة مع المعالج **Build** لو تبي.\n\nشخبارك؟ تبي تحجز واحد الآن ولا عندك استفسار آخر؟ 😊",
+        "severity": 2
+      },
+    "as an ai": {
+      "phrase": "as an ai",
+      "reason": "ai_revealing",
+      "firstSeen": 1760176124726,
+      "lastSeen": 1760176124726,
+      "occurrences": 1,
+      "context": "As an AI assistant for MOBPC, I can tell you that our store hours are 10 AM to 10 PM, seven days a week. We're located in Al Khuwair, Muscat. Is there anything specific you're looking to purchase today?",
+      "severity": 3
+    }
+  },
+  "stats": {
+    "totalEntries": 11,
+    "dialectIssues": 4,
+    "greetingIssues": 4,
+    "aiRevealingIssues": 3,
+    "otherIssues": 0,
+    "lastUpdated": 1760176124726
+  },
+  "version": "1.0.0"
+}

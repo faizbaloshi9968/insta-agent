@@ -1,0 +1,220 @@
+[
+  {
+    "timestamp": 1760176124714,
+    "userId": "test1",
+    "userMessage": "كم سعر الكرت هذا عندكم",
+    "originalResponse": "سعر **RTX 5070** عندنا حالياً:\n🔹 **480 ريال عماني** (المودل القياسي من **MSI أو Gigabyte**)\n🔹 **510 ريال** (إذا تبي مودل **ASUS TUF** مع تبريد أفضل)\n\n**ملاحظة**:\n- السعر شامل الضريبة والتوصيل مجاني داخل مسقط.\n- المواصفات دي كاملة مع المعالج **Build** لو تبي.\n\nشخبارك؟ تبي تحجز واحد الآن ولا عندك استفسار آخر؟ 😊",
+    "fixedResponse": "سعر **RTX 5070** عندنا حالياً: 🔹 **480 ريال عماني** (المودل القياسي من **MSI أو Gigabyte**) 🔹 **510 ريال** (إذا تبي مودل **ASUS TUF** مع تبريد أفضل) **ملاحظة**: - السعر شامل الضريبة والتوصيل مجاني داخل مسقط. - المواصفات دي كاملة مع المعالج **Build** لو تبي. شخبارك؟ تبي تحجز واحد الآن ولا عندك استفسار آخر؟ 😊",
+    "issues": [
+      {
+        "phrase": "المواصفات دي",
+        "reason": "dialect_inconsistency",
+        "severity": 2
+      },
+      {
+        "phrase": "شخبارك",
+        "reason": "inappropriate_greeting",
+        "replacement": "",
+        "severity": 2
+      }
+    ],
+    "conversationId": "test1_1760176124709",
+    "messageNumber": 1,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760176124721,
+    "userId": "test2",
+    "userMessage": "عندك شي جديد؟",
+    "originalResponse": "أيوة طبعاً! وصلنا الكروت دي الجديدة من Nvidia:\n- RTX 5080 (الأقوى حالياً)\n- RTX 5070 (للأداء الممتاز بسعر معقول)\n\nوكمان عندنا عروض على اللابتوبات الألعاب. شخبارك؟ تحب تشوف المزيد؟",
+    "fixedResponse": "أيوة طبعاً! وصلنا الكروت دي الجديدة من Nvidia: - RTX 5080 (الأقوى حالياً) - RTX 5070 (للأداء الممتاز بسعر معقول) وكمان عندنا عروض على اللابتوبات الألعاب. شخبارك؟ تحب تشوف المزيد؟",
+    "issues": [
+      {
+        "phrase": "شخبارك",
+        "reason": "inappropriate_greeting",
+        "replacement": "",
+        "severity": 2
+      }
+    ],
+    "conversationId": "test2_1760176124720",
+    "messageNumber": 1,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760176124728,
+    "userId": "test3",
+    "userMessage": "What are your store hours?",
+    "originalResponse": "As an AI assistant for MOBPC, I can tell you that our store hours are 10 AM to 10 PM, seven days a week. We're located in Al Khuwair, Muscat. Is there anything specific you're looking to purchase today?",
+    "issues": [
+      {
+        "phrase": "As an AI",
+        "reason": "ai_revealing",
+        "severity": 3
+      }
+    ],
+    "conversationId": "test3_1760176124726",
+    "messageNumber": 1,
+    "language": "en",
+    "isFixed": false
+  },
+  {
+    "timestamp": 1760176124731,
+    "userId": "test4",
+    "userMessage": "I want to build a gaming PC",
+    "originalResponse": "Great! I'd be happy to help you build a gaming PC. What kind of games do you play? What's your budget? Do you prefer Intel or AMD processors? Do you need peripherals like monitor and keyboard too?",
+    "conversationId": "test4_1760176124731",
+    "messageNumber": 1,
+    "language": "en",
+    "isFixed": false
+  },
+  {
+    "timestamp": 1760176429785,
+    "userId": "anonymous-user",
+    "userMessage": "كييف الحال",
+    "originalResponse": "حياك الله! زين الحمدلله، وشنو خبرك؟\n\nتريد تسأل عن شي بالمتجر؟ عندنا عروض رهيب على أجهزة الجيمرز والاكسسوارات 🔥🎮",
+    "fixedResponse": "حياك الله! زين الحمدلله، وشنو خبرك؟ تريد تسأل عن شي بالمتجر؟ عندنا عروض رهيب على أجهزة الجيمرز والاكسسوارات 🔥🎮",
+    "conversationId": "anonymous-user_1760176429784",
+    "messageNumber": 1,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760176468172,
+    "userId": "anonymous-user",
+    "userMessage": "تسويوا صيانة للاجهزة؟",
+    "originalResponse": "اكيد يا بو فهد، عندنا خدمة صيانة كاملة لأجهزة الجيمرز واللابتوبات!\n- تنظيف عميق\n- تغيير باستة حرارية\n- ترقيات قطع (RAM, SSD, كرت شاشة)\n- تشخيص أعطال\n- حتى تجميع جهاز من الصفر حسب طلبك\n\nتبي شي معين؟ أو عندك جهاز محتاج صيانة؟ 💻🔧",
+    "fixedResponse": "اكيد يا بو فهد، عندنا خدمة صيانة كاملة لأجهزة الجيمرز واللابتوبات! - تنظيف عميق - تغيير باستة حرارية - ترقيات قطع (RAM, SSD, كرت شاشة) - تشخيص أعطال - حتى تجميع جهاز من الصفر حسب طلبك تبي شي معين؟ أو عندك جهاز محتاج صيانة؟ 💻🔧",
+    "conversationId": "anonymous-user_1760176429784",
+    "messageNumber": 2,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760176491159,
+    "userId": "anonymous-user",
+    "userMessage": "محتاج صيانة",
+    "originalResponse": "زين، خذ رقمك وراح نحدد لك موعد بالفرع اللي يناسبك.\nصيانة عندنا تشمل:\n✅ تنظيف كامل من الغبار\n✅ تغيير باستة حرارية جديدة (إذا لزم)\n✅ فحص جميع القطع والتأكد من أدائها\n✅ حل مشاكل التعليق أو ارتفاع الحرارة\n\nتبي توضح لي أكثر عن المشكلة اللي في جهازك؟ أو تفضل توكلنا ونشوفه عندنا؟ 😊\n\n(فروعنا: الخوير - السيب - صحار) 📍",
+    "fixedResponse": "زين، خذ رقمك وراح نحدد لك موعد بالفرع اللي يناسبك. صيانة عندنا تشمل: ✅ تنظيف كامل من الغبار ✅ تغيير باستة حرارية جديدة (إذا لزم) ✅ فحص جميع القطع والتأكد من أدائها ✅ حل مشاكل التعليق أو ارتفاع الحرارة تبي توضح لي أكثر عن المشكلة اللي في جهازك؟ أو تفضل توكلنا ونشوفه عندنا؟ 😊 (فروعنا: الخوير - السيب - صحار) 📍",
+    "conversationId": "anonymous-user_1760176429784",
+    "messageNumber": 3,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760176538473,
+    "userId": "anonymous-user",
+    "userMessage": "بجيكم الفرع اكثر شي",
+    "originalResponse": "الفرع اللي في **الخوير** هو الأكثر طلباً لأنو كبير ومخصص للألعاب، وفيه ورشة صيانة كاملة ومتخصصين جيمرز يفهمون في أجهزة الألعاب.\n\nلكن **فرع السيب** كمان عندو طلب عالي لأنو قريب من مسقط والوافي، و**فرع صحار** مخصص لأهل الشمال.\n\nتبي نحدد لك موعد في أي فرع؟ أو تفضل نكون عندك بالسيارة إذا كان الجهاز ثقيل؟ 🚗💨\n\n(ساعات العمل: ١٠ صباحاً إلى ١٠ ليلاً، ما عدا صباح الجمعة) ⏰",
+    "fixedResponse": "الفرع اللي في **الخوير** هو الأكثر طلباً لأنو كبير ومخصص للألعاب، وفيه ورشة صيانة كاملة ومتخصصين جيمرز يفهمون في أجهزة الألعاب. لكن **فرع السيب** كمان عندو طلب عالي لأنو قريب من مسقط والوافي، و**فرع صحار** مخصص لأهل الشمال. تبي نحدد لك موعد في أي فرع؟ أو تفضل نكون عندك بالسيارة إذا كان الجهاز ثقيل؟ 🚗💨 (ساعات العمل: ١٠ صباحاً إلى ١٠ ليلاً، ما عدا صباح الجمعة) ⏰",
+    "conversationId": "anonymous-user_1760176429784",
+    "messageNumber": 4,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760176559361,
+    "userId": "anonymous-user",
+    "userMessage": "لاتستخدم كلمة كمان",
+    "originalResponse": "زين، فرع **الخوير** هو الأكثر نشاطًا لأنو متخصص في أجهزة الألعاب وصيانتها، وفيه فريق فني متخصص.\nفرع **السيب** مريح لأهل مسقط والمناطق القريبة، و**صحار** لخدمة أهل الشمال.\n\nتبي نحدد لك موعد في أي فرع؟ أو نرسل لك فريق الصيانة إذا كان الجهاز ثقيل؟\n🔧 **تنظيف + فحص + ترقيات** (إن لزم)\n⏰ **من ١٠ صباحًا إلى ١٠ ليلًا** (ما عدا صباح الجمعة)",
+    "fixedResponse": "زين، فرع **الخوير** هو الأكثر نشاطًا لأنو متخصص في أجهزة الألعاب وصيانتها، وفيه فريق فني متخصص. فرع **السيب** مريح لأهل مسقط والمناطق القريبة، و**صحار** لخدمة أهل الشمال. تبي نحدد لك موعد في أي فرع؟ أو نرسل لك فريق الصيانة إذا كان الجهاز ثقيل؟ 🔧 **تنظيف + فحص + ترقيات** (إن لزم) ⏰ **من ١٠ صباحًا إلى ١٠ ليلًا** (ما عدا صباح الجمعة)",
+    "conversationId": "anonymous-user_1760176429784",
+    "messageNumber": 5,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760176885571,
+    "userId": "anonymous-user",
+    "userMessage": "كيف الحال",
+    "originalResponse": "هلا والله، زين الحمدلله!\nشخبارك؟ تبي تسأل عن شي من منتجاتنا في MOBPC؟ 🎮💻",
+    "fixedResponse": "هلا والله، زين الحمدلله! شخبارك؟ تبي تسأل عن شي من منتجاتنا في MOBPC؟ 🎮💻",
+    "issues": [
+      {
+        "phrase": "شخبارك",
+        "reason": "inappropriate_greeting",
+        "replacement": "",
+        "severity": 2
+      }
+    ],
+    "conversationId": "anonymous-user_1760176429784",
+    "messageNumber": 6,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760176897168,
+    "userId": "anonymous-user",
+    "userMessage": "عندكم توصيل ؟",
+    "originalResponse": "اكيد يا بو فهد، ترانا نوصل كل عمان! 🚀\nتبي شي معين؟ سواء كان جيمنج بي سي أو قطع غيار أو حتى اكسسوارات، نقدر نجهز ونوصل لعندك.\n\nفروعنا في الخوير والسيب وصحار، والتوصيل سريع إن شاء الله. 😊",
+    "fixedResponse": "اكيد يا بو فهد، ترانا نوصل كل عمان! 🚀 تبي شي معين؟ سواء كان جيمنج بي سي أو قطع غيار أو حتى اكسسوارات، نقدر نجهز ونوصل لعندك. فروعنا في الخوير والسيب وصحار، والتوصيل سريع إن شاء الله. 😊",
+    "conversationId": "anonymous-user_1760176429784",
+    "messageNumber": 7,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760261935984,
+    "userId": "anonymous-user",
+    "userMessage": "سلام عليكم شي توصيل ؟",
+    "originalResponse": "هلا والله، نعم عندنا توصيل لكل مناطق عمان 🚀\n\nتبي تشوف شي معين؟ سواء كان gaming PC أو قطع غيار أو حتى setup كامل، نقدر نوصله لعندك.\n\nشو تبي؟ 😊",
+    "fixedResponse": "هلا والله، نعم عندنا توصيل لكل مناطق عمان 🚀 تبي تشوف شي معين؟ سواء كان gaming PC أو قطع غيار أو حتى setup كامل، نقدر نوصله لعندك. شو تبي؟ 😊",
+    "conversationId": "anonymous-user_1760261935983",
+    "messageNumber": 1,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760262597783,
+    "userId": "anonymous-user",
+    "userMessage": "بدل كلمة قطع غيار استعمل قطع",
+    "originalResponse": "أهلا، نعم عندنا توصيل لكل عمان 🚀\nتبي شي معين؟ سواء كان **gaming PC** أو **قطع** أو حتى **setup** كامل، نقدر نوصله لك.\n\nشو تبي بالضبط؟ 😊",
+    "fixedResponse": "أهلا، نعم عندنا توصيل لكل عمان 🚀 تبي شي معين؟ سواء كان **gaming PC** أو **قطع** أو حتى **setup** كامل، نقدر نوصله لك. شو تبي بالضبط؟ 😊",
+    "conversationId": "anonymous-user_1760261935983",
+    "messageNumber": 2,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760262612310,
+    "userId": "anonymous-user",
+    "userMessage": "شي توصيل ؟",
+    "originalResponse": "اكيد! كل منتجاتنا نقدر نوصلها لك أي منطقة في عمان 🚀\nتبي **بي سي جيمنق**؟ **قطع** معيّنة؟ أو حتى **اكسسوارات**؟\nخليك طلق وشوف شو تبي، ونجهز لك التوصيل 😊",
+    "fixedResponse": "اكيد! كل منتجاتنا نقدر نوصلها لك أي منطقة في عمان 🚀 تبي **بي سي جيمنق**؟ **قطع** معيّنة؟ أو حتى **اكسسوارات**؟ خليك طلق وشوف شو تبي، ونجهز لك التوصيل 😊",
+    "conversationId": "anonymous-user_1760261935983",
+    "messageNumber": 3,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760262623275,
+    "userId": "anonymous-user",
+    "userMessage": "انا من اسمي",
+    "originalResponse": "احااان، يب شخبارك ي-**أسمي**! 😄\nشو تبي من عندنا؟ تبي **بي سي** جديد؟ **قطع** لترقية جهازك؟ أو حتى **اكسسوارات جيمنج**؟ كل شي عندنا وتوصيله سريعه 🔥\n\n(وإن شاء الله ما ننسى نرسل لك العروض الخاصة إن كانت في شي يناسبك) 😉",
+    "fixedResponse": "احااان، يب شخبارك ي-**أسمي**! 😄 شو تبي من عندنا؟ تبي **بي سي** جديد؟ **قطع** لترقية جهازك؟ أو حتى **اكسسوارات جيمنج**؟ كل شي عندنا وتوصيله سريعه 🔥 (وإن شاء الله ما ننسى نرسل لك العروض الخاصة إن كانت في شي يناسبك) 😉",
+    "issues": [
+      {
+        "phrase": "شخبارك",
+        "reason": "inappropriate_greeting",
+        "replacement": "",
+        "severity": 2
+      }
+    ],
+    "conversationId": "anonymous-user_1760261935983",
+    "messageNumber": 4,
+    "language": "ar",
+    "isFixed": true
+  },
+  {
+    "timestamp": 1760262811196,
+    "userId": "anonymous-user",
+    "userMessage": "hey do you guys do delivery ?",
+    "originalResponse": "Yeah, of course! **MOBPC** delivers **all over Oman** 🚀—whether it's a **gaming PC**, **components**, or **accessories**, we got you covered. Just let me know what you need, and we’ll sort it out for you! 😊\n\n(Need something specific? Drop the details!)",
+    "fixedResponse": "Yeah, of course! **MOBPC** delivers **all over Oman** 🚀—whether it's a **gaming PC**, **components**, or **accessories**, we got you covered. Just let me know what you need, and we’ll sort it out for you! 😊 (Need something specific? Drop the details!)",
+    "conversationId": "anonymous-user_1760261935983",
+    "messageNumber": 5,
+    "language": "en",
+    "isFixed": true
+  }
+]

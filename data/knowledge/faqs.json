@@ -1,0 +1,36 @@
+{
+  "faqs": [
+    {
+      "question": "Do you build custom PCs?",
+      "answer": "Yes! We offer custom PC building services. Tell us your budget and requirements, and we'll build the perfect system for you."
+    },
+    {
+      "question": "What brands do you carry?",
+      "answer": "We carry major brands including MSI, ASUS, Gigabyte, Corsair, NVIDIA, AMD, Intel, and more."
+    },
+    {
+      "question": "Do you offer technical support?",
+      "answer": "Yes, we provide technical support for all products purchased from us during the warranty period."
+    },
+    {
+      "question": "Can I upgrade my existing PC?",
+      "answer": "Absolutely! Bring your PC to our store and we'll help you choose and install the right upgrades."
+    },
+    {
+      "question": "Do you have gaming laptops?",
+      "answer": "Yes, we stock gaming laptops from MSI, ASUS ROG, and other premium brands."
+    },
+    {
+      "question": "What's your delivery time?",
+      "answer": "Same-day delivery in Muscat for orders placed before 2 PM. Next-day delivery for other areas in Oman."
+    },
+    {
+      "question": "Do you offer student discounts?",
+      "answer": "Yes, we offer 5% student discount with valid student ID."
+    },
+    {
+      "question": "Can I test products before buying?",
+      "answer": "Yes, we have demo units available in store for most gaming peripherals."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "muscat_main": {
+    "id": "muscat_main",
+    "name": "Muscat Main Store",
+    "nameAr": "فرع مسقط الرئيسي",
+    "location": "Al Khuwair, Near City Centre",
+    "phone": "+968 2444 5555",
+    "whatsapp": "+968 9444 5555",
+    "email": "muscat@mobpc.om",
+    "workingHours": {
+      "sunday_thursday": "9:00 AM - 10:00 PM",
+      "friday": "2:00 PM - 10:00 PM",
+      "saturday": "9:00 AM - 10:00 PM"
+    },
+    "services": [
+      "sales",
+      "repairs",
+      "custom_builds",
+      "gaming_setup"
+    ],
+    "products": []
+  },
+  "salalah_branch": {
+    "id": "salalah_branch",
+    "name": "Salalah Branch",
+    "nameAr": "فرع صلالة",
+    "location": "Salalah City Center, Ground Floor",
+    "phone": "+968 2333 4444",
+    "whatsapp": "+968 9333 4444",
+    "email": "salalah@mobpc.om",
+    "workingHours": {
+      "sunday_thursday": "9:00 AM - 9:00 PM",
+      "friday": "2:00 PM - 9:00 PM",
+      "saturday": "9:00 AM - 9:00 PM"
+    },
+    "services": [
+      "sales",
+      "basic_repairs"
+    ],
+    "products": []
+  },
+  "sohar_branch": {
+    "id": "sohar_branch",
+    "name": "Sohar Branch",
+    "nameAr": "فرع صحار",
+    "location": "Sohar Mall, First Floor",
+    "phone": "+968 2666 7777",
+    "whatsapp": "+968 9666 7777",
+    "email": "sohar@mobpc.om",
+    "workingHours": {
+      "sunday_thursday": "10:00 AM - 9:00 PM",
+      "friday": "2:00 PM - 9:00 PM",
+      "saturday": "10:00 AM - 9:00 PM"
+    },
+    "services": [
+      "sales"
+    ],
+    "products": []
+  }
+}

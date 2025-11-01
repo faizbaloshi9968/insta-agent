@@ -1,0 +1,67 @@
+{
+  "userId": "default-user",
+  "conversationCount": 10,
+  "lastInteraction": "2025-10-16T10:36:27.015Z",
+  "topics": [
+    "laptop",
+    "price",
+    "graphics card",
+    "gaming",
+    "monitor"
+  ],
+  "personalInfo": {},
+  "preferences": {},
+  "recentMessages": [
+    {
+      "role": "user",
+      "content": "هل لديكم لابتوبات الالعاب؟",
+      "timestamp": "2025-10-16T10:23:07.312Z"
+    },
+    {
+      "role": "assistant",
+      "content": "I couldn't find any products matching \"لابتوبات الالعاب؟\". Could you be more specific?",
+      "timestamp": "2025-10-16T10:23:07.312Z"
+    },
+    {
+      "role": "user",
+      "content": "كيف الحال",
+      "timestamp": "2025-10-16T10:23:22.045Z"
+    },
+    {
+      "role": "assistant",
+      "content": "مرحباً يا حبيبي! كيف حالك؟ الحمد لله، كل شيء تمام عندي. والله, وإنت؟ ما شاء الله، إن شاء الله تكون بخير. إذا احتجت أي شيء، أنا جاهز أساعدك! ما قصرت",
+      "timestamp": "2025-10-16T10:23:22.799Z"
+    },
+    {
+      "role": "user",
+      "content": "كيف الحال",
+      "timestamp": "2025-10-16T10:33:15.638Z"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "timestamp": "2025-10-16T10:33:20.959Z"
+    },
+    {
+      "role": "user",
+      "content": "كيف الحال",
+      "timestamp": "2025-10-16T10:36:16.152Z"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "timestamp": "2025-10-16T10:36:18.559Z"
+    },
+    {
+      "role": "user",
+      "content": "سلام عليكم",
+      "timestamp": "2025-10-16T10:36:26.064Z"
+    },
+    {
+      "role": "assistant",
+      "content": "دقيقة وعليكم السلام شلونك",
+      "timestamp": "2025-10-16T10:36:27.015Z"
+    }
+  ],
+  "recentMessageCount": 20
+}

@@ -1,0 +1,59 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "status": "PASS",
+      "query": "تقدرون تجمعون لي كمبيوتر؟",
+      "confidence": 2.8695652173913047,
+      "matched": "تقدرون تجمعون كمبيوتر؟"
+    },
+    {
+      "id": 2,
+      "status": "PASS",
+      "query": "ما هي ساعات العمل؟",
+      "confidence": 2.3529411764705883,
+      "matched": "ما هي ساعات العمل؟"
+    },
+    {
+      "id": 3,
+      "status": "PASS",
+      "query": "عندكم توصيل؟",
+      "confidence": 2.2784810126582276,
+      "matched": "عندكم توصيل؟"
+    },
+    {
+      "id": 4,
+      "status": "PASS",
+      "query": "كيف أتواصل معكم؟",
+      "confidence": 3.8181818181818183,
+      "matched": "كيف أتواصل معكم؟"
+    },
+    {
+      "id": 5,
+      "status": "PASS",
+      "query": "ما هو الضمان؟",
+      "confidence": 1.5476190476190477,
+      "matched": "ما هو الضمان؟"
+    },
+    {
+      "id": 6,
+      "status": "FAIL",
+      "query": "أين فرع الخوير؟",
+      "expected": true,
+      "got": false
+    },
+    {
+      "id": 7,
+      "status": "PASS",
+      "query": "كيف أدفع؟",
+      "confidence": 1.4666666666666668,
+      "matched": "كيف أدفع؟"
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "passed": 6,
+    "failed": 1,
+    "successRate": 85.71428571428571
+  }
+}

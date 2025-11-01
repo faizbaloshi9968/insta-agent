@@ -1,0 +1,93 @@
+{
+  "current_offers": [
+    {
+      "id": "gaming_bundle_2024",
+      "title": "Gaming PC Bundle Deal",
+      "titleAr": "عرض حزمة الكمبيوتر للألعاب",
+      "description": "Buy any gaming PC and get 20% off on gaming peripherals",
+      "descriptionAr": "اشتر أي كمبيوتر ألعاب واحصل على خصم 20% على ملحقات الألعاب",
+      "valid_from": "2024-10-01",
+      "valid_until": "2024-10-31",
+      "terms": [
+        "Applies to keyboards, mice, and headsets only",
+        "Cannot be combined with other offers",
+        "While stocks last"
+      ],
+      "discount_type": "percentage",
+      "discount_value": 20
+    },
+    {
+      "id": "student_discount",
+      "title": "Student Special",
+      "titleAr": "عرض خاص للطلاب",
+      "description": "5% discount for all students with valid ID",
+      "descriptionAr": "خصم 5% لجميع الطلاب مع بطاقة طالب سارية",
+      "valid_from": "2024-09-01",
+      "valid_until": "2024-12-31",
+      "terms": [
+        "Valid student ID required",
+        "Applicable on all products",
+        "In-store only"
+      ],
+      "discount_type": "percentage",
+      "discount_value": 5
+    },
+    {
+      "id": "ram_upgrade_promo",
+      "title": "Free RAM Upgrade",
+      "titleAr": "ترقية ذاكرة مجانية",
+      "description": "Free 8GB RAM upgrade on selected desktop PCs",
+      "descriptionAr": "ترقية 8GB RAM مجانية على أجهزة كمبيوتر مكتبية مختارة",
+      "valid_from": "2024-10-15",
+      "valid_until": "2024-11-15",
+      "terms": [
+        "On selected models only",
+        "Subject to availability",
+        "Installation included"
+      ],
+      "discount_type": "freebie",
+      "discount_value": "8GB RAM"
+    }
+  ],
+  "loyalty_program": {
+    "available": false,
+    "coming_soon": true,
+    "planned_launch": "2025-01-01",
+    "planned_benefits": [
+      "Points on every purchase",
+      "Birthday discounts",
+      "Early access to sales",
+      "Free shipping on all orders"
+    ]
+  },
+  "seasonal_sales": [
+    {
+      "name": "Black Friday",
+      "nameAr": "الجمعة السوداء",
+      "typical_discount": "Up to 50%",
+      "period": "Last Friday of November"
+    },
+    {
+      "name": "National Day Sale",
+      "nameAr": "عروض العيد الوطني",
+      "typical_discount": "Up to 30%",
+      "period": "November 18"
+    },
+    {
+      "name": "Back to School",
+      "nameAr": "العودة للمدارس",
+      "typical_discount": "10-20%",
+      "period": "August-September"
+    }
+  ],
+  "referral_program": {
+    "available": true,
+    "reward": "50 OMR voucher for both referrer and referee",
+    "minimum_purchase": "500 OMR",
+    "terms": [
+      "Referee must be a new customer",
+      "Voucher valid for 3 months",
+      "Cannot be exchanged for cash"
+    ]
+  }
+}

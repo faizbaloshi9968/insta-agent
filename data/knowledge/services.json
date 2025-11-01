@@ -1,0 +1,58 @@
+{
+  "custom_pc_builds": {
+    "available": true,
+    "description": "We build custom gaming and workstation PCs tailored to your budget and needs",
+    "descriptionAr": "نقوم ببناء أجهزة كمبيوتر مخصصة للألعاب والعمل حسب ميزانيتك واحتياجاتك",
+    "turnaround_time": "3-5 days",
+    "consultation": "Free",
+    "warranty": "1 year on labor, parts as per manufacturer",
+    "process": [
+      "Free consultation to understand your needs",
+      "Component selection within your budget",
+      "Professional assembly and cable management",
+      "Stress testing and benchmarking",
+      "OS installation and driver updates",
+      "Delivery or pickup"
+    ]
+  },
+  "repairs": {
+    "available": true,
+    "types": ["hardware", "software", "upgrades", "maintenance"],
+    "diagnostic_fee": "5 OMR (waived if repaired with us)",
+    "warranty": "30 days on repairs",
+    "common_repairs": [
+      "Screen replacement",
+      "Battery replacement",
+      "SSD/HDD upgrade",
+      "RAM upgrade",
+      "Thermal paste replacement",
+      "Virus removal",
+      "OS reinstallation"
+    ]
+  },
+  "gaming_setup_consultation": {
+    "available": true,
+    "description": "Expert advice on building the perfect gaming setup",
+    "descriptionAr": "استشارة خبراء لبناء إعداد الألعاب المثالي",
+    "cost": "Free with purchase",
+    "includes": [
+      "PC specification recommendations",
+      "Monitor selection advice",
+      "Peripheral recommendations",
+      "Desk and chair suggestions",
+      "RGB lighting setup"
+    ]
+  },
+  "installation_service": {
+    "available": true,
+    "description": "Professional installation at your location",
+    "cost": "20 OMR within Muscat, 30 OMR other areas",
+    "includes": [
+      "Delivery to your location",
+      "Unboxing and setup",
+      "Cable management",
+      "Software installation",
+      "Basic training"
+    ]
+  }
+}

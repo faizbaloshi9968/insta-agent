@@ -1,0 +1,43 @@
+{
+  "about": "MOBPC is a specialized gaming PC and technology store in Oman. We build custom PCs, sell components and accessories, and deliver orders throughout the sultanate.",
+  "branches": ["Muscat - Al Khuwair", "Seeb - Near City Centre", "Sohar - Next to Lulu Hypermarket"],
+  "services": ["Gaming PC builds", "PC upgrades", "Hardware components & accessories", "Delivery across Oman"],
+  "faq": {
+    "delivery": "Absolutely, we deliver anywhere in Oman 🇴🇲 - Same day in Muscat, 1-2 days for other regions",
+    "promotions": "We announce all offers and competitions first on our Instagram page.",
+    "working_hours": "We're open from 10 AM to 10 PM daily, except Friday mornings.",
+    "contact": "You can message us directly on Instagram or WhatsApp the store at +968 24271240."
+  },
+  "products": {
+    "gaming_pcs": [
+      {
+        "name": "MOBPC Pro Gamer",
+        "specs": "i7-13700K, RTX 4070, 32GB DDR5 RAM, 1TB SSD",
+        "price": "899 OMR",
+        "available": true
+      },
+      {
+        "name": "MOBPC Ultra",
+        "specs": "i9-13900K, RTX 4080, 64GB DDR5 RAM, 2TB SSD",
+        "price": "1299 OMR",
+        "available": true
+      },
+      {
+        "name": "MOBPC Starter",
+        "specs": "i5-13600K, RTX 4060, 16GB DDR5 RAM, 500GB SSD",
+        "price": "599 OMR",
+        "available": true
+      }
+    ],
+    "graphics_cards": [
+      "RTX 5080", "RTX 5070", "RTX 5060", "RTX 4080", "RTX 4070", "RTX 4060"
+    ],
+    "accessories": [
+      "RGB Mechanical Keyboards", "Gaming Mice", "Headsets", "144Hz and 240Hz Monitors"
+    ]
+  },
+  "warranty": {
+    "custom_builds": "2 years full warranty from MOBPC",
+    "components": "Manufacturer warranty (1-3 years depending on the component)"
+  }
+}

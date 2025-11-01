@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOBPC Agent Training - Omani Phrases & Knowledge</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #666;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #2a5298;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: 500;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #2a5298;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        button {
+            background: #2a5298;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #1e3c72;
+        }
+
+        .phrase-list {
+            max-height: 300px;
+            overflow-y: auto;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        .phrase-item {
+            padding: 10px;
+            margin-bottom: 10px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+        }
+
+        .phrase-content {
+            flex: 1;
+        }
+
+        .phrase-arabic {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .phrase-english {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .phrase-context {
+            font-size: 12px;
+            color: #999;
+            font-style: italic;
+        }
+
+        .delete-btn {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2a5298;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .success-message {
+            background: #28a745;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            display: none;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .tab {
+            padding: 10px 20px;
+            background: #f8f9fa;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .tab.active {
+            background: #2a5298;
+            color: white;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🇴🇲 MOBPC Agent Training Center</h1>
+            <p>Train your AI agent with Omani phrases, MOBPC knowledge, and customer service responses</p>
+        </div>
+
+        <div class="grid">
+            <!-- Omani Phrases Training -->
+            <div class="card">
+                <h2>🗣️ Omani Phrases Training</h2>
+                <div class="success-message" id="phraseSuccess">Phrase added successfully!</div>
+                
+                <form id="phraseForm">
+                    <div class="form-group">
+                        <label>Arabic Phrase</label>
+                        <input type="text" id="arabicPhrase" placeholder="مثال: وين المحل؟" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>English Translation</label>
+                        <input type="text" id="englishPhrase" placeholder="Example: Where is the shop?" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Context/Usage</label>
+                        <select id="phraseContext">
+                            <option value="greeting">Greeting</option>
+                            <option value="inquiry">Product Inquiry</option>
+                            <option value="purchase">Purchase Related</option>
+                            <option value="support">Technical Support</option>
+                            <option value="casual">Casual Chat</option>
+                            <option value="location">Location/Directions</option>
+                            <option value="complaint">Complaint</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Response Template</label>
+                        <textarea id="responseTemplate" placeholder="How the agent should respond to this..."></textarea>
+                    </div>
+                    
+                    <button type="submit">Add Phrase</button>
+                </form>
+                
+                <h3 style="margin-top: 20px; margin-bottom: 10px;">Saved Phrases</h3>
+                <div class="phrase-list" id="phraseList"></div>
+            </div>
+
+            <!-- MOBPC Knowledge Base -->
+            <div class="card">
+                <h2>💼 MOBPC Knowledge Base</h2>
+                
+                <div class="tabs">
+                    <button class="tab active" onclick="switchTab('products')">Products</button>
+                    <button class="tab" onclick="switchTab('policies')">Policies</button>
+                    <button class="tab" onclick="switchTab('locations')">Locations</button>
+                </div>
+                
+                <div class="tab-content active" id="products-tab">
+                    <form id="productForm">
+                        <div class="form-group">
+                            <label>Product Category</label>
+                            <select id="productCategory">
+                                <option value="gaming-pc">Gaming PCs</option>
+                                <option value="laptop">Laptops</option>
+                                <option value="gpu">Graphics Cards</option>
+                                <option value="cpu">Processors</option>
+                                <option value="monitor">Monitors</option>
+                                <option value="accessories">Accessories</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Product Name</label>
+                            <input type="text" id="productName" placeholder="e.g., RTX 5080 Gaming PC">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Key Features</label>
+                            <textarea id="productFeatures" placeholder="List main features..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Price (OMR)</label>
+                            <input type="number" id="productPrice" placeholder="299">
+                        </div>
+                        
+                        <button type="submit">Add Product Info</button>
+                    </form>
+                </div>
+                
+                <div class="tab-content" id="policies-tab">
+                    <form id="policyForm">
+                        <div class="form-group">
+                            <label>Policy Type</label>
+                            <select id="policyType">
+                                <option value="warranty">Warranty</option>
+                                <option value="return">Return Policy</option>
+                                <option value="shipping">Shipping</option>
+                                <option value="payment">Payment Methods</option>
+                                <option value="support">Support Hours</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Policy Details</label>
+                            <textarea id="policyDetails" placeholder="Explain the policy..."></textarea>
+                        </div>
+                        
+                        <button type="submit">Add Policy</button>
+                    </form>
+                </div>
+                
+                <div class="tab-content" id="locations-tab">
+                    <form id="locationForm">
+                        <div class="form-group">
+                            <label>Branch Name</label>
+                            <input type="text" id="branchName" placeholder="e.g., Muscat Main Branch">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Address</label>
+                            <textarea id="branchAddress" placeholder="Full address..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Working Hours</label>
+                            <input type="text" id="workingHours" placeholder="e.g., 10 AM - 10 PM">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Contact</label>
+                            <input type="text" id="branchContact" placeholder="Phone number">
+                        </div>
+                        
+                        <button type="submit">Add Location</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Response Templates -->
+            <div class="card">
+                <h2>📝 Response Templates</h2>
+                
+                <form id="templateForm">
+                    <div class="form-group">
+                        <label>Scenario</label>
+                        <select id="scenario">
+                            <option value="price_inquiry">Price Inquiry</option>
+                            <option value="stock_check">Stock Check</option>
+                            <option value="warranty_question">Warranty Question</option>
+                            <option value="technical_support">Technical Support</option>
+                            <option value="complaint">Complaint</option>
+                            <option value="recommendation">Product Recommendation</option>
+                            <option value="comparison">Product Comparison</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Template (use {variables})</label>
+                        <textarea id="template" placeholder="e.g., The {product} costs {price} OMR. We have {stock} units available."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Tone</label>
+                        <select id="tone">
+                            <option value="professional">Professional</option>
+                            <option value="friendly">Friendly</option>
+                            <option value="casual">Casual</option>
+                            <option value="apologetic">Apologetic</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit">Save Template</button>
+                </form>
+            </div>
+
+            <!-- Training Statistics -->
+            <div class="card">
+                <h2>📊 Training Statistics</h2>
+                
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-value" id="phraseCount">0</div>
+                        <div class="stat-label">Omani Phrases</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value" id="productCount">0</div>
+                        <div class="stat-label">Products</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value" id="templateCount">0</div>
+                        <div class="stat-label">Templates</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value" id="knowledgeCount">0</div>
+                        <div class="stat-label">Knowledge Items</div>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 20px;">
+                    <button onclick="exportTraining()">📥 Export Training Data</button>
+                    <button onclick="importTraining()">📤 Import Training Data</button>
+                    <button onclick="clearTraining()" style="background: #dc3545;">🗑️ Clear All</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Load saved data
+        let trainingData = {
+            phrases: [],
+            products: [],
+            policies: [],
+            locations: [],
+            templates: []
+        };
+
+        // Load from localStorage
+        function loadData() {
+            const saved = localStorage.getItem('mobpc_training');
+            if (saved) {
+                trainingData = JSON.parse(saved);
+                updateUI();
+            }
+        }
+
+        // Save to localStorage
+        function saveData() {
+            localStorage.setItem('mobpc_training', JSON.stringify(trainingData));
+            updateStats();
+        }
+
+        // Update UI
+        function updateUI() {
+            updatePhraseList();
+            updateStats();
+        }
+
+        // Update phrase list
+        function updatePhraseList() {
+            const list = document.getElementById('phraseList');
+            list.innerHTML = '';
+            
+            trainingData.phrases.forEach((phrase, index) => {
+                const item = document.createElement('div');
+                item.className = 'phrase-item';
+                item.innerHTML = `
+                    <div class="phrase-content">
+                        <div class="phrase-arabic">${phrase.arabic}</div>
+                        <div class="phrase-english">${phrase.english}</div>
+                        <div class="phrase-context">Context: ${phrase.context}</div>
+                    </div>
+                    <button class="delete-btn" onclick="deletePhrase(${index})">Delete</button>
+                `;
+                list.appendChild(item);
+            });
+        }
+
+        // Update statistics
+        function updateStats() {
+            document.getElementById('phraseCount').textContent = trainingData.phrases.length;
+            document.getElementById('productCount').textContent = trainingData.products.length;
+            document.getElementById('templateCount').textContent = trainingData.templates.length;
+            document.getElementById('knowledgeCount').textContent = 
+                trainingData.products.length + 
+                trainingData.policies.length + 
+                trainingData.locations.length;
+        }
+
+        // Add phrase
+        document.getElementById('phraseForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const phrase = {
+                arabic: document.getElementById('arabicPhrase').value,
+                english: document.getElementById('englishPhrase').value,
+                context: document.getElementById('phraseContext').value,
+                response: document.getElementById('responseTemplate').value,
+                timestamp: new Date().toISOString()
+            };
+            
+            trainingData.phrases.push(phrase);
+            saveData();
+            updateUI();
+            
+            // Show success message
+            document.getElementById('phraseSuccess').style.display = 'block';
+            setTimeout(() => {
+                document.getElementById('phraseSuccess').style.display = 'none';
+            }, 3000);
+            
+            // Clear form
+            document.getElementById('phraseForm').reset();
+            
+            // Send to backend
+            sendToBackend('phrase', phrase);
+        });
+
+        // Add product
+        document.getElementById('productForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const product = {
+                category: document.getElementById('productCategory').value,
+                name: document.getElementById('productName').value,
+                features: document.getElementById('productFeatures').value,
+                price: document.getElementById('productPrice').value,
+                timestamp: new Date().toISOString()
+            };
+            
+            trainingData.products.push(product);
+            saveData();
+            updateUI();
+            
+            document.getElementById('productForm').reset();
+            sendToBackend('product', product);
+        });
+
+        // Delete phrase
+        function deletePhrase(index) {
+            trainingData.phrases.splice(index, 1);
+            saveData();
+            updateUI();
+        }
+
+        // Switch tabs
+        function switchTab(tab) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            
+            event.target.classList.add('active');
+            document.getElementById(`${tab}-tab`).classList.add('active');
+        }
+
+        // Export training data
+        function exportTraining() {
+            const dataStr = JSON.stringify(trainingData, null, 2);
+            const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
+            
+            const exportFileDefaultName = `mobpc_training_${new Date().toISOString().split('T')[0]}.json`;
+            
+            const linkElement = document.createElement('a');
+            linkElement.setAttribute('href', dataUri);
+            linkElement.setAttribute('download', exportFileDefaultName);
+            linkElement.click();
+        }
+
+        // Import training data
+        function importTraining() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = '.json';
+            
+            input.onchange = e => {
+                const file = e.target.files[0];
+                const reader = new FileReader();
+                
+                reader.onload = event => {
+                    try {
+                        const imported = JSON.parse(event.target.result);
+                        trainingData = { ...trainingData, ...imported };
+                        saveData();
+                        updateUI();
+                        alert('Training data imported successfully!');
+                    } catch (error) {
+                        alert('Error importing file: ' + error.message);
+                    }
+                };
+                
+                reader.readAsText(file);
+            };
+            
+            input.click();
+        }
+
+        // Clear all training
+        function clearTraining() {
+            if (confirm('Are you sure you want to clear all training data?')) {
+                trainingData = {
+                    phrases: [],
+                    products: [],
+                    policies: [],
+                    locations: [],
+                    templates: []
+                };
+                saveData();
+                updateUI();
+            }
+        }
+
+        // Send to backend
+        async function sendToBackend(type, data) {
+            try {
+                const response = await fetch('/api/training', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ type, data })
+                });
+                
+                if (!response.ok) {
+                    console.error('Failed to send training data to backend');
+                }
+            } catch (error) {
+                console.error('Error sending to backend:', error);
+            }
+        }
+
+        // Initialize
+        loadData();
+    </script>
+</body>
+</html>

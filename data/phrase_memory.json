@@ -1,0 +1,683 @@
+{
+  "phrases": {
+    "حياك": {
+      "text": "حياك",
+      "language": "ar",
+      "frequency": 5,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "omani"
+    },
+    "شلونك": {
+      "text": "شلونك",
+      "language": "ar",
+      "frequency": 4,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "khaleeji"
+    },
+    "تبي": {
+      "text": "تبي",
+      "language": "ar",
+      "frequency": 6,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "khaleeji"
+    },
+    "وايد": {
+      "text": "وايد",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "omani"
+    },
+    "صج": {
+      "text": "صج",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "khaleeji"
+    },
+    "ما غالية": {
+      "text": "ما غالية",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "omani"
+    },
+    "خوش": {
+      "text": "خوش",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "omani"
+    },
+    "فديتك": {
+      "text": "فديتك",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "khaleeji"
+    },
+    "rtx 4080": {
+      "text": "RTX 4080",
+      "language": "en",
+      "frequency": 4,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "category": "technical"
+    },
+    "gaming pc": {
+      "text": "gaming PC",
+      "language": "en",
+      "frequency": 5,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "category": "gaming"
+    },
+    "setup": {
+      "text": "setup",
+      "language": "en",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "category": "gaming"
+    },
+    "رهيب": {
+      "text": "رهيب",
+      "language": "ar",
+      "frequency": 4,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "khaleeji"
+    },
+    "بو فهد": {
+      "text": "بو فهد",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "dialect": "omani"
+    },
+    "ببجي": {
+      "text": "ببجي",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "category": "gaming"
+    },
+    "فورتنايت": {
+      "text": "فورتنايت",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1697010367000,
+      "lastSeen": 1697010367000,
+      "category": "gaming"
+    },
+    "كم سعر": {
+      "text": "كم سعر",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176124707,
+      "lastSeen": 1760176124707,
+      "dialect": "unknown"
+    },
+    "الكرت هذا": {
+      "text": "الكرت هذا",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176124707,
+      "lastSeen": 1760176124707,
+      "dialect": "unknown"
+    },
+    "سعر": {
+      "text": "سعر",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176124707,
+      "lastSeen": 1760176124707,
+      "dialect": "unknown"
+    },
+    "الكرت": {
+      "text": "الكرت",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176124707,
+      "lastSeen": 1760176124707,
+      "dialect": "unknown"
+    },
+    "هذا": {
+      "text": "هذا",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176124707,
+      "lastSeen": 1760176124707,
+      "dialect": "unknown"
+    },
+    "عندكم": {
+      "text": "عندكم",
+      "language": "ar",
+      "frequency": 2,
+      "firstSeen": 1760176124707,
+      "lastSeen": 1760176894285,
+      "dialect": "unknown"
+    },
+    "عندك شي": {
+      "text": "عندك شي",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176124719,
+      "lastSeen": 1760176124719,
+      "dialect": "unknown"
+    },
+    "عندك": {
+      "text": "عندك",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176124719,
+      "lastSeen": 1760176124719,
+      "dialect": "unknown"
+    },
+    "جديد؟": {
+      "text": "جديد؟",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176124719,
+      "lastSeen": 1760176124719,
+      "dialect": "unknown"
+    },
+    "what are": {
+      "text": "What are",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124725,
+      "lastSeen": 1760176124725
+    },
+    "your store": {
+      "text": "your store",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124725,
+      "lastSeen": 1760176124725
+    },
+    "what": {
+      "text": "What",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124725,
+      "lastSeen": 1760176124725
+    },
+    "your": {
+      "text": "your",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124725,
+      "lastSeen": 1760176124725
+    },
+    "store": {
+      "text": "store",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124725,
+      "lastSeen": 1760176124725
+    },
+    "hours?": {
+      "text": "hours?",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124725,
+      "lastSeen": 1760176124725
+    },
+    "build": {
+      "text": "build",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124730,
+      "lastSeen": 1760176124730,
+      "category": "gaming"
+    },
+    "gaming": {
+      "text": "gaming",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124730,
+      "lastSeen": 1760176124730,
+      "category": "gaming"
+    },
+    "i want": {
+      "text": "I want",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124730,
+      "lastSeen": 1760176124730
+    },
+    "to build": {
+      "text": "to build",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124730,
+      "lastSeen": 1760176124730,
+      "category": "gaming"
+    },
+    "a gaming": {
+      "text": "a gaming",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124730,
+      "lastSeen": 1760176124730,
+      "category": "gaming"
+    },
+    "want": {
+      "text": "want",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760176124730,
+      "lastSeen": 1760176124730
+    },
+    "كييف الحال": {
+      "text": "كييف الحال",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176428431,
+      "lastSeen": 1760176428431,
+      "dialect": "unknown"
+    },
+    "كييف": {
+      "text": "كييف",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176428431,
+      "lastSeen": 1760176428431,
+      "dialect": "unknown"
+    },
+    "الحال": {
+      "text": "الحال",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1760176428431,
+      "lastSeen": 1760337767440,
+      "dialect": "unknown"
+    },
+    "تسويوا صيانة": {
+      "text": "تسويوا صيانة",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176466065,
+      "lastSeen": 1760176466065,
+      "dialect": "unknown"
+    },
+    "تسويوا": {
+      "text": "تسويوا",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176466065,
+      "lastSeen": 1760176466065,
+      "dialect": "unknown"
+    },
+    "صيانة": {
+      "text": "صيانة",
+      "language": "ar",
+      "frequency": 2,
+      "firstSeen": 1760176466065,
+      "lastSeen": 1760176487333,
+      "dialect": "unknown"
+    },
+    "للاجهزة؟": {
+      "text": "للاجهزة؟",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176466065,
+      "lastSeen": 1760176466065,
+      "dialect": "unknown"
+    },
+    "محتاج صيانة": {
+      "text": "محتاج صيانة",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176487333,
+      "lastSeen": 1760176487333,
+      "dialect": "unknown"
+    },
+    "محتاج": {
+      "text": "محتاج",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176487333,
+      "lastSeen": 1760176487333,
+      "dialect": "unknown"
+    },
+    "بجيكم الفرع": {
+      "text": "بجيكم الفرع",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176524825,
+      "lastSeen": 1760176524825,
+      "dialect": "unknown"
+    },
+    "اكثر شي": {
+      "text": "اكثر شي",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176524825,
+      "lastSeen": 1760176524825,
+      "dialect": "unknown"
+    },
+    "بجيكم": {
+      "text": "بجيكم",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176524825,
+      "lastSeen": 1760176524825,
+      "dialect": "unknown"
+    },
+    "الفرع": {
+      "text": "الفرع",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176524825,
+      "lastSeen": 1760176524825,
+      "dialect": "unknown"
+    },
+    "اكثر": {
+      "text": "اكثر",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176524825,
+      "lastSeen": 1760176524825,
+      "dialect": "unknown"
+    },
+    "لاتستخدم كلمة": {
+      "text": "لاتستخدم كلمة",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176555711,
+      "lastSeen": 1760176555711,
+      "dialect": "unknown"
+    },
+    "لاتستخدم": {
+      "text": "لاتستخدم",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176555711,
+      "lastSeen": 1760176555711,
+      "dialect": "unknown"
+    },
+    "كلمة": {
+      "text": "كلمة",
+      "language": "ar",
+      "frequency": 2,
+      "firstSeen": 1760176555711,
+      "lastSeen": 1760262596531,
+      "dialect": "unknown"
+    },
+    "كمان": {
+      "text": "كمان",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176555711,
+      "lastSeen": 1760176555711,
+      "dialect": "unknown"
+    },
+    "كيف الحال": {
+      "text": "كيف الحال",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176884498,
+      "lastSeen": 1760176884498,
+      "dialect": "unknown"
+    },
+    "كيف": {
+      "text": "كيف",
+      "language": "ar",
+      "frequency": 2,
+      "firstSeen": 1760176884498,
+      "lastSeen": 1760337767440,
+      "dialect": "unknown"
+    },
+    "عندكم توصيل": {
+      "text": "عندكم توصيل",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760176894285,
+      "lastSeen": 1760176894285,
+      "dialect": "unknown"
+    },
+    "توصيل": {
+      "text": "توصيل",
+      "language": "ar",
+      "frequency": 3,
+      "firstSeen": 1760176894285,
+      "lastSeen": 1760262610711,
+      "dialect": "unknown"
+    },
+    "سلام عليكم": {
+      "text": "سلام عليكم",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760261933961,
+      "lastSeen": 1760261933961,
+      "dialect": "unknown"
+    },
+    "شي توصيل": {
+      "text": "شي توصيل",
+      "language": "ar",
+      "frequency": 2,
+      "firstSeen": 1760261933961,
+      "lastSeen": 1760262610711,
+      "dialect": "unknown"
+    },
+    "سلام": {
+      "text": "سلام",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760261933961,
+      "lastSeen": 1760261933961,
+      "dialect": "unknown"
+    },
+    "عليكم": {
+      "text": "عليكم",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760261933961,
+      "lastSeen": 1760261933961,
+      "dialect": "unknown"
+    },
+    "بدل كلمة": {
+      "text": "بدل كلمة",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262596531,
+      "lastSeen": 1760262596531,
+      "dialect": "unknown"
+    },
+    "قطع غيار": {
+      "text": "قطع غيار",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262596531,
+      "lastSeen": 1760262596531,
+      "dialect": "unknown"
+    },
+    "استعمل قطع": {
+      "text": "استعمل قطع",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262596531,
+      "lastSeen": 1760262596531,
+      "dialect": "levantine"
+    },
+    "بدل": {
+      "text": "بدل",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262596531,
+      "lastSeen": 1760262596531,
+      "dialect": "unknown"
+    },
+    "قطع": {
+      "text": "قطع",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262596531,
+      "lastSeen": 1760262596531,
+      "dialect": "unknown"
+    },
+    "غيار": {
+      "text": "غيار",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262596531,
+      "lastSeen": 1760262596531,
+      "dialect": "unknown"
+    },
+    "استعمل": {
+      "text": "استعمل",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262596531,
+      "lastSeen": 1760262596531,
+      "dialect": "levantine"
+    },
+    "انا من": {
+      "text": "انا من",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262621161,
+      "lastSeen": 1760262621161,
+      "dialect": "unknown"
+    },
+    "اسمي": {
+      "text": "اسمي",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760262621161,
+      "lastSeen": 1760262621161,
+      "dialect": "unknown"
+    },
+    "hey do": {
+      "text": "hey do",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760262808946,
+      "lastSeen": 1760262808946
+    },
+    "you guys": {
+      "text": "you guys",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760262808946,
+      "lastSeen": 1760262808946
+    },
+    "do delivery": {
+      "text": "do delivery",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760262808946,
+      "lastSeen": 1760262808946
+    },
+    "hey": {
+      "text": "hey",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760262808946,
+      "lastSeen": 1760262808946
+    },
+    "you": {
+      "text": "you",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760262808946,
+      "lastSeen": 1760262808946
+    },
+    "guys": {
+      "text": "guys",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760262808946,
+      "lastSeen": 1760262808946
+    },
+    "delivery": {
+      "text": "delivery",
+      "language": "en",
+      "frequency": 1,
+      "firstSeen": 1760262808946,
+      "lastSeen": 1760262808946
+    },
+    "اهلا كيف": {
+      "text": "اهلا كيف",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760337767440,
+      "lastSeen": 1760337767440,
+      "dialect": "unknown"
+    },
+    "اهلا": {
+      "text": "اهلا",
+      "language": "ar",
+      "frequency": 1,
+      "firstSeen": 1760337767440,
+      "lastSeen": 1760337767440,
+      "dialect": "unknown"
+    }
+  },
+  "stats": {
+    "totalPhrases": 80,
+    "arabicPhrases": 58,
+    "englishPhrases": 22,
+    "lastUpdated": 1760337767441,
+    "userCount": 7
+  },
+  "users": {
+    "user123": {
+      "id": "user123",
+      "favoriteExpressions": [
+        "gaming pc",
+        "rtx 4080",
+        "تبي",
+        "شلونك"
+      ],
+      "lastInteraction": 1697010367000
+    },
+    "test1": {
+      "id": "test1",
+      "favoriteExpressions": [],
+      "lastInteraction": 1760176124707
+    },
+    "test2": {
+      "id": "test2",
+      "favoriteExpressions": [],
+      "lastInteraction": 1760176124719
+    },
+    "test3": {
+      "id": "test3",
+      "favoriteExpressions": [],
+      "lastInteraction": 1760176124725
+    },
+    "test4": {
+      "id": "test4",
+      "favoriteExpressions": [],
+      "lastInteraction": 1760176124730
+    },
+    "anonymous-user": {
+      "id": "anonymous-user",
+      "favoriteExpressions": [
+        "توصيل"
+      ],
+      "lastInteraction": 1760262808946
+    },
+    "default-user": {
+      "id": "default-user",
+      "favoriteExpressions": [
+        "الحال"
+      ],
+      "lastInteraction": 1760337767440
+    }
+  },
+  "version": "1.0.0"
+}

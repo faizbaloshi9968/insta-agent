@@ -1,0 +1,78 @@
+[
+  {
+    "id": "muscat_main",
+    "name": "Muscat Main Store",
+    "location": "Al Khuwair, Near City Centre",
+    "description": "Our flagship store with the largest inventory and demo area",
+    "nearbyLandmarks": "City Centre Mall, Al Khuwair Roundabout",
+    "phone": "+968 2444 5555",
+    "email": "muscat@mobpc.om",
+    "workingHours": "Sun-Thu: 9AM-10PM, Fri-Sat: 10AM-11PM",
+    "manager": "Ahmed Al-Rashdi",
+    "services": ["PC Building", "Repairs", "Consultations", "Gaming Zone"],
+    "productCount": 0,
+    "totalStock": 0,
+    "stockData": {},
+    "coordinates": {
+      "lat": 23.5880,
+      "lng": 58.3829
+    }
+  },
+  {
+    "id": "salalah_branch",
+    "name": "Salalah Branch",
+    "location": "Salalah City Center, Ground Floor",
+    "description": "Southern region branch serving Dhofar governorate",
+    "nearbyLandmarks": "Salalah Gardens Mall, Sultan Qaboos Mosque",
+    "phone": "+968 2333 4444",
+    "email": "salalah@mobpc.om",
+    "workingHours": "Sun-Thu: 9AM-9PM, Fri-Sat: 10AM-10PM",
+    "manager": "Khalid Al-Mahri",
+    "services": ["PC Building", "Repairs", "Consultations"],
+    "productCount": 0,
+    "totalStock": 0,
+    "stockData": {},
+    "coordinates": {
+      "lat": 17.0151,
+      "lng": 54.0924
+    }
+  },
+  {
+    "id": "sohar_branch",
+    "name": "Sohar Branch",
+    "location": "Sohar Mall, First Floor",
+    "description": "North Batinah branch with focus on gaming products",
+    "nearbyLandmarks": "Sohar Port, Sohar University",
+    "phone": "+968 2666 7777",
+    "email": "sohar@mobpc.om",
+    "workingHours": "Sun-Thu: 9AM-9PM, Fri-Sat: 10AM-10PM",
+    "manager": "Mohammed Al-Balushi",
+    "services": ["PC Building", "Repairs"],
+    "productCount": 0,
+    "totalStock": 0,
+    "stockData": {},
+    "coordinates": {
+      "lat": 24.3643,
+      "lng": 56.7469
+    }
+  },
+  {
+    "id": "barka_branch",
+    "name": "Barka Branch",
+    "location": "Barka, Inside Grand Center",
+    "description": "New branch serving South Batinah region",
+    "nearbyLandmarks": "Grand Center, Barka Main Road",
+    "phone": "+968 2688 9999",
+    "email": "barka@mobpc.om",
+    "workingHours": "Sun-Thu: 9AM-9PM, Fri-Sat: 10AM-10PM",
+    "manager": "Ali Al-Harthy",
+    "services": ["PC Building", "Repairs", "Consultations"],
+    "productCount": 0,
+    "totalStock": 0,
+    "stockData": {},
+    "coordinates": {
+      "lat": 23.6797,
+      "lng": 57.8891
+    }
+  }
+]

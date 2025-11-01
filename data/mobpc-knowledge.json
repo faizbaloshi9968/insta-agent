@@ -1,0 +1,132 @@
+{
+  "company": {
+    "name": "MOBPC Oman",
+    "nameAr": "موب بي سي عُمان",
+    "description": "Leading gaming PC and computer accessories retailer in Oman",
+    "established": "2018",
+    "website": "https://mobpcom.com",
+    "email": "info@mobpcom.com",
+    "phone": "+968 24271240",
+    "workingHours": "10:00 AM - 10:00 PM (Daily)",
+    "socialMedia": {
+      "instagram": "@mobpcom",
+      "facebook": "mobpcom",
+      "whatsapp": "+968 24271240"
+    }
+  },
+  "locations": [
+    {
+      "name": "Main Branch - Muscat",
+      "nameAr": "الفرع الرئيسي - مسقط",
+      "address": "Al Khuwair, Muscat, Oman",
+      "phone": "+968 24271240",
+      "hours": "10 AM - 10 PM",
+      "services": ["Sales", "Technical Support", "Custom PC Building", "Repairs"]
+    }
+  ],
+  "services": {
+    "customPCBuilding": {
+      "name": "Custom PC Building",
+      "nameAr": "تجميع كمبيوتر مخصص",
+      "description": "Build your dream gaming PC with expert guidance",
+      "turnaround": "2-3 business days",
+      "warranty": "2 years on builds"
+    },
+    "technicalSupport": {
+      "name": "Technical Support",
+      "nameAr": "الدعم الفني",
+      "description": "Expert support for all PC-related issues",
+      "availability": "10 AM - 10 PM",
+      "remoteSupport": true
+    },
+    "delivery": {
+      "name": "Delivery Service",
+      "nameAr": "خدمة التوصيل",
+      "muscat": "Same day or next day",
+      "otherCities": "2-3 business days",
+      "freeDeliveryAbove": 50
+    }
+  },
+  "policies": {
+    "warranty": {
+      "graphics_cards": "2-3 years manufacturer warranty",
+      "processors": "3 years manufacturer warranty",
+      "custom_builds": "2 years MOBPC warranty",
+      "monitors": "1-3 years depending on brand",
+      "accessories": "1 year standard warranty"
+    },
+    "returns": {
+      "period": "7 days for unopened items",
+      "conditions": "Original packaging, all accessories, receipt required",
+      "exceptions": "Custom builds, opened software, damaged items"
+    },
+    "payment": {
+      "methods": ["Cash", "Card", "Bank Transfer", "Installments available"],
+      "installments": "0% interest for 3-6 months on select items"
+    }
+  },
+  "productCategories": [
+    {
+      "id": "gaming-pc",
+      "name": "Gaming PCs",
+      "nameAr": "أجهزة كمبيوتر الألعاب",
+      "brands": ["MSI", "ASUS", "Custom Builds"],
+      "priceRange": "299 - 2999 OMR"
+    },
+    {
+      "id": "graphics-cards",
+      "name": "Graphics Cards",
+      "nameAr": "كروت الشاشة",
+      "brands": ["NVIDIA", "AMD", "MSI", "ASUS", "GIGABYTE", "GALAX", "PNY", "SAPPHIRE"],
+      "popular": ["RTX 5080", "RTX 5070", "RTX 5060", "RX 9070 XT"]
+    },
+    {
+      "id": "processors",
+      "name": "Processors",
+      "nameAr": "المعالجات",
+      "brands": ["Intel", "AMD"],
+      "popular": ["Intel i5-14400F", "Intel i7-14700K", "AMD Ryzen 7 7800X3D", "AMD Ryzen 9 9950X"]
+    },
+    {
+      "id": "monitors",
+      "name": "Gaming Monitors",
+      "nameAr": "شاشات الألعاب",
+      "brands": ["AOC", "MSI", "ASUS", "LG", "Samsung"],
+      "features": ["144Hz+", "1ms response", "HDR", "IPS/VA panels"]
+    },
+    {
+      "id": "laptops",
+      "name": "Gaming Laptops",
+      "nameAr": "لابتوبات الألعاب",
+      "brands": ["ASUS ROG", "MSI", "HP OMEN", "Lenovo Legion", "Acer Nitro"],
+      "priceRange": "399 - 1999 OMR"
+    }
+  ],
+  "commonQuestions": {
+    "bestGamingPC": {
+      "q": "What's the best gaming PC for my budget?",
+      "a": "It depends on your needs. For 1080p gaming: RTX 5060 builds (500-700 OMR). For 1440p: RTX 5070 builds (800-1200 OMR). For 4K: RTX 5080/5090 builds (1500+ OMR)."
+    },
+    "buildVsBuy": {
+      "q": "Should I build or buy pre-built?",
+      "a": "Pre-built PCs come with 2-year warranty and are ready to use. Custom builds offer better value and customization. We offer both with expert support!"
+    },
+    "warranty": {
+      "q": "What warranty do you offer?",
+      "a": "Custom builds: 2 years MOBPC warranty. Pre-built PCs: Manufacturer warranty (usually 1-2 years). Components: Varies by brand (1-3 years)."
+    },
+    "payment": {
+      "q": "Do you offer installments?",
+      "a": "Yes! 0% interest installments for 3-6 months on purchases above 200 OMR with participating banks."
+    }
+  },
+  "competitiveAdvantages": [
+    "Largest selection of gaming components in Oman",
+    "Expert custom PC building service",
+    "2-year warranty on all custom builds",
+    "Same-day delivery in Muscat",
+    "Technical support in Arabic and English",
+    "Competitive prices with price match guarantee",
+    "0% installment plans available"
+  ]
+}

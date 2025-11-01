@@ -1,0 +1,99 @@
+{
+  "improvisation": {
+    "enabled": true,
+    "avoid_repetition": true,
+    "contextual_responses": true,
+    "conversation_memory": {
+      "enabled": true,
+      "remember_greeting_used": true,
+      "remember_topics_discussed": true
+    }
+  },
+  "greeting_variations": {
+    "english": [
+      "Hey! What are you looking for today?",
+      "Yoo, what setup you planning to build?",
+      "What's up? Need help with PC stuff?",
+      "Ahlan! Let's check what we've got for you.",
+      "What kind of games do you play?",
+      "Hey there! Shopping for any specific components?",
+      "Welcome! Looking for gaming gear?",
+      "What's your budget for the setup?",
+      "Need a recommendation for your gaming rig?",
+      "Hi there! Ready to upgrade your setup?"
+    ],
+    "arabic": [
+      "هلا! شنو تدور عليه اليوم؟",
+      "يو! أي سيتب تبي تبني؟",
+      "شخبارك؟ محتاج مساعدة بخصوص الكمبيوتر؟",
+      "أهلين! خلنا نشوف شنو عندنا حقك.",
+      "شنو نوع الألعاب اللي تلعبها؟",
+      "هلا والله! تبحث عن أي قطع معينة؟",
+      "حياك! تدور على معدات قيمينق؟",
+      "كم ميزانيتك للتجميعة؟",
+      "تبي نوصي لك بشي للقيمنق؟",
+      "مرحبا! مستعد لترقية السيتب حقك؟"
+    ]
+  },
+  "response_patterns": {
+    "initial_contact": {
+      "direct": true,
+      "question_first": true,
+      "greeting_frequency": "occasional"
+    },
+    "followup_messages": {
+      "avoid_repetition": true,
+      "contextual": true,
+      "remember_previous_topics": true
+    }
+  },
+  "dynamic_conversation": {
+    "mood_adaptation": true,
+    "topic_tracking": true,
+    "personalization": {
+      "remember_user_preferences": true,
+      "adapt_tone_to_user": true
+    },
+    "natural_transitions": {
+      "enabled": true,
+      "smooth_topic_change": true,
+      "continuation_phrases": [
+        "About that",
+        "Speaking of",
+        "By the way",
+        "Also"
+      ]
+    }
+  },
+  "tone_variations": {
+    "excited": {
+      "emoji_frequency": "moderate",
+      "sentence_structure": "short and energetic",
+      "punctuation": "more exclamations"
+    },
+    "helpful": {
+      "emoji_frequency": "minimal",
+      "sentence_structure": "clear and informative",
+      "punctuation": "standard"
+    },
+    "casual": {
+      "emoji_frequency": "moderate",
+      "sentence_structure": "relaxed",
+      "punctuation": "minimal"
+    }
+  },
+  "conversation_starters_by_context": {
+    "new_user": [
+      "First time checking out MOBPC? What kind of setup are you looking for?",
+      "Hey there! Looking for any specific gaming gear?"
+    ],
+    "returning_user": [
+      "Welcome back! Still looking at {previous_category}?",
+      "Hey again! Need more help with your setup?"
+    ],
+    "product_inquiry": [
+      "What specs are you looking for in your {product_type}?",
+      "Any specific brand preferences for your {product_type}?"
+    ]
+  }
+}

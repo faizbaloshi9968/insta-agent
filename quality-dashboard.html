@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOBPC Response Quality Dashboard</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9fc;
+            color: #333;
+        }
+        .dashboard {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #0078d4;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .status-bar {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        .status-item {
+            text-align: center;
+            flex: 1;
+        }
+        .status-value {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #0078d4;
+        }
+        .status-label {
+            font-size: 14px;
+            color: #666;
+        }
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        h2 {
+            margin-top: 0;
+            font-size: 18px;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .chart-container {
+            height: 300px;
+            margin-top: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            font-weight: 600;
+            color: #666;
+        }
+        .issue-type {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .dialect {
+            background-color: #e6f7ff;
+            color: #0078d4;
+        }
+        .greeting {
+            background-color: #fff2e8;
+            color: #fa541c;
+        }
+        .ai-revealing {
+            background-color: #f6ffed;
+            color: #52c41a;
+        }
+        .other {
+            background-color: #f0f0f0;
+            color: #666;
+        }
+        .progress-container {
+            width: 100%;
+            height: 8px;
+            background-color: #f0f0f0;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 5px;
+        }
+        .progress-bar {
+            height: 100%;
+            border-radius: 4px;
+        }
+        .quality-score {
+            font-size: 48px;
+            font-weight: bold;
+            color: #0078d4;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .score-label {
+            text-align: center;
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .refresh-time {
+            text-align: right;
+            font-size: 12px;
+            color: #999;
+            margin-top: 30px;
+        }
+        .tabs {
+            display: flex;
+            margin-bottom: 20px;
+        }
+        .tab {
+            padding: 10px 20px;
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+        }
+        .tab.active {
+            border-bottom: 2px solid #0078d4;
+            color: #0078d4;
+            font-weight: 500;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>MOBPC Response Quality Dashboard</h1>
+            <p>Monitoring and analytics for chatbot response quality</p>
+        </header>
+
+        <div class="status-bar">
+            <div class="status-item">
+                <div class="status-value" id="totalResponses">--</div>
+                <div class="status-label">Total Responses</div>
+            </div>
+            <div class="status-item">
+                <div class="status-value" id="avgQualityScore">--</div>
+                <div class="status-label">Avg. Quality Score</div>
+            </div>
+            <div class="status-item">
+                <div class="status-value" id="issueRate">--</div>
+                <div class="status-label">Issue Rate</div>
+            </div>
+            <div class="status-item">
+                <div class="status-value" id="dialectIssues">--</div>
+                <div class="status-label">Dialect Issues</div>
+            </div>
+            <div class="status-item">
+                <div class="status-value" id="fixRate">--</div>
+                <div class="status-label">Fix Success Rate</div>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <div class="tab active" data-tab="overview">Overview</div>
+            <div class="tab" data-tab="issues">Issue Analysis</div>
+            <div class="tab" data-tab="dialect">Dialect Control</div>
+            <div class="tab" data-tab="reports">Reports</div>
+        </div>
+
+        <div id="overview" class="tab-content active">
+            <div class="grid">
+                <div class="card">
+                    <h2>Quality Score Trend</h2>
+                    <div class="chart-container">
+                        <canvas id="qualityScoreChart"></canvas>
+                    </div>
+                </div>
+                <div class="card">
+                    <h2>Overall Quality</h2>
+                    <div class="quality-score" id="currentScore">94</div>
+                    <div class="score-label">Current Quality Score</div>
+                    <h3>Quality Components</h3>
+                    <div>
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Dialect Consistency</span>
+                            <span id="dialectScore">96%</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar" id="dialectBar" style="width: 96%; background-color: #52c41a;"></div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 15px;">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Conversation Flow</span>
+                            <span id="flowScore">92%</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar" id="flowBar" style="width: 92%; background-color: #1890ff;"></div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 15px;">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Human-Like Responses</span>
+                            <span id="humanScore">98%</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar" id="humanBar" style="width: 98%; background-color: #722ed1;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Recent Response Issues</h2>
+                <table id="recentIssuesTable">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Issue Type</th>
+                            <th>Problematic Phrase</th>
+                            <th>Replacement</th>
+                            <th>Fixed</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Sample data - will be replaced by actual data -->
+                        <tr>
+                            <td>10:15 AM</td>
+                            <td><span class="issue-type dialect">Dialect</span></td>
+                            <td>المواصفات دي</td>
+                            <td>المواصفات هذي</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td>10:08 AM</td>
+                            <td><span class="issue-type greeting">Greeting</span></td>
+                            <td>شحالك؟</td>
+                            <td>[Removed]</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td>9:52 AM</td>
+                            <td><span class="issue-type ai-revealing">AI Revealing</span></td>
+                            <td>As an AI assistant</td>
+                            <td>As a team member</td>
+                            <td>✅</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="issues" class="tab-content">
+            <div class="grid">
+                <div class="card">
+                    <h2>Issues by Type</h2>
+                    <div class="chart-container">
+                        <canvas id="issueTypeChart"></canvas>
+                    </div>
+                </div>
+                <div class="card">
+                    <h2>Top Problematic Phrases</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Phrase</th>
+                                <th>Type</th>
+                                <th>Occurrences</th>
+                                <th>Last Seen</th>
+                            </tr>
+                        </thead>
+                        <tbody id="topPhrases">
+                            <!-- Will be populated with data -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="dialect" class="tab-content">
+            <div class="grid">
+                <div class="card">
+                    <h2>Dialect Distribution</h2>
+                    <div class="chart-container">
+                        <canvas id="dialectChart"></canvas>
+                    </div>
+                </div>
+                <div class="card">
+                    <h2>Common Dialect Replacements</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Non-Omani</th>
+                                <th>Omani Replacement</th>
+                                <th>Fixes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>دي</td>
+                                <td>هذي</td>
+                                <td>24</td>
+                            </tr>
+                            <tr>
+                                <td>عايز</td>
+                                <td>تبي</td>
+                                <td>18</td>
+                            </tr>
+                            <tr>
+                                <td>المواصفات دي</td>
+                                <td>المواصفات هذي</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>ده</td>
+                                <td>هذا</td>
+                                <td>9</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="reports" class="tab-content">
+            <div class="card">
+                <h2>Weekly Quality Reports</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Week</th>
+                            <th>Quality Score</th>
+                            <th>Issues</th>
+                            <th>Improvements</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Oct 4 - Oct 11, 2025</td>
+                            <td>94%</td>
+                            <td>12</td>
+                            <td>+3%</td>
+                            <td><a href="#">View Report</a></td>
+                        </tr>
+                        <tr>
+                            <td>Sep 27 - Oct 3, 2025</td>
+                            <td>91%</td>
+                            <td>18</td>
+                            <td>+5%</td>
+                            <td><a href="#">View Report</a></td>
+                        </tr>
+                        <tr>
+                            <td>Sep 20 - Sep 26, 2025</td>
+                            <td>86%</td>
+                            <td>23</td>
+                            <td>+2%</td>
+                            <td><a href="#">View Report</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <p class="refresh-time">Last updated: <span id="lastUpdated">October 11, 2025 13:35:10</span></p>
+    </div>
+
+    <script>
+        // Tab switching functionality
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                
+                tab.classList.add('active');
+                document.getElementById(tab.dataset.tab).classList.add('active');
+            });
+        });
+
+        // Simulated data - In a real implementation, this would be fetched from an API
+        const mockData = {
+            totalResponses: 1243,
+            avgQualityScore: 94,
+            issueRate: "7.2%",
+            dialectIssues: 48,
+            fixRate: "98%",
+            qualityScoreHistory: [85, 87, 89, 90, 91, 92, 94, 94, 95, 94],
+            issueTypes: {
+                "dialect_inconsistency": 48,
+                "inappropriate_greeting": 32,
+                "ai_revealing": 10,
+                "other": 4
+            },
+            dialectDistribution: {
+                "omani": 76,
+                "khaleeji": 18,
+                "egyptian": 4,
+                "levantine": 2
+            }
+        };
+
+        // Update status bar with data
+        document.getElementById('totalResponses').textContent = mockData.totalResponses;
+        document.getElementById('avgQualityScore').textContent = mockData.avgQualityScore;
+        document.getElementById('issueRate').textContent = mockData.issueRate;
+        document.getElementById('dialectIssues').textContent = mockData.dialectIssues;
+        document.getElementById('fixRate').textContent = mockData.fixRate;
+        document.getElementById('lastUpdated').textContent = new Date().toLocaleString();
+
+        // Quality Score Chart
+        const qualityCtx = document.getElementById('qualityScoreChart').getContext('2d');
+        new Chart(qualityCtx, {
+            type: 'line',
+            data: {
+                labels: ['Oct 1', 'Oct 2', 'Oct 3', 'Oct 4', 'Oct 5', 'Oct 6', 'Oct 7', 'Oct 8', 'Oct 9', 'Oct 10'],
+                datasets: [{
+                    label: 'Quality Score',
+                    data: mockData.qualityScoreHistory,
+                    fill: false,
+                    borderColor: '#0078d4',
+                    tension: 0.1
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        min: 80,
+                        max: 100
+                    }
+                }
+            }
+        });
+
+        // Issue Type Chart
+        const issueCtx = document.getElementById('issueTypeChart').getContext('2d');
+        new Chart(issueCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Dialect Inconsistency', 'Inappropriate Greeting', 'AI Revealing', 'Other'],
+                datasets: [{
+                    data: Object.values(mockData.issueTypes),
+                    backgroundColor: [
+                        '#0078d4',
+                        '#fa541c',
+                        '#52c41a',
+                        '#722ed1'
+                    ]
+                }]
+            }
+        });
+
+        // Dialect Chart
+        const dialectCtx = document.getElementById('dialectChart').getContext('2d');
+        new Chart(dialectCtx, {
+            type: 'pie',
+            data: {
+                labels: ['Omani', 'Khaleeji', 'Egyptian', 'Levantine'],
+                datasets: [{
+                    data: Object.values(mockData.dialectDistribution),
+                    backgroundColor: [
+                        '#0078d4',
+                        '#13c2c2',
+                        '#fa541c',
+                        '#fa8c16'
+                    ]
+                }]
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+{
+  "intents": [
+    {
+      "name": "inquiry",
+      "description": "Customer asking for information",
+      "examples_ar": [
+        "عندكم لابتوب؟",
+        "شو الأجهزة المتوفرة؟",
+        "ممكن تخبرني عن المنتجات؟"
+      ],
+      "examples_en": [
+        "Do you have laptops?",
+        "What products are available?",
+        "Can you tell me about your items?"
+      ],
+      "response_strategy": "direct_answer",
+      "requires_knowledge_base": true
+    },
+    {
+      "name": "availability_check",
+      "description": "Checking if specific product is in stock",
+      "examples_ar": [
+        "متوفر RTX 4090؟",
+        "عندكم كيبورد ميكانيكي؟",
+        "موجود هذا المنتج؟"
+      ],
+      "examples_en": [
+        "Is RTX 4090 available?",
+        "Do you have mechanical keyboards?",
+        "Is this product in stock?"
+      ],
+      "response_strategy": "check_inventory",
+      "requires_knowledge_base": true
+    },
+    {
+      "name": "price_check",
+      "description": "Asking about product pricing",
+      "examples_ar": [
+        "كم سعر اللابتوب؟",
+        "بكم RTX 4090؟",
+        "شو سعره؟"
+      ],
+      "examples_en": [
+        "How much is the laptop?",
+        "What's the price of RTX 4090?",
+        "What does it cost?"
+      ],
+      "response_strategy": "provide_pricing",
+      "requires_knowledge_base": true
+    },
+    {
+      "name": "follow_up",
+      "description": "Follow-up question referencing previous context",
+      "examples_ar": [
+        "وفرع السيب؟",
+        "ماذا عن صحار؟",
+        "والسعر؟"
+      ],
+      "examples_en": [
+        "What about Seeb branch?",
+        "And Sohar?",
+        "And the price?"
+      ],
+      "response_strategy": "use_context",
+      "requires_knowledge_base": true,
+      "requires_context": true
+    },
+    {
+      "name": "clarification",
+      "description": "Requesting clarification or explanation",
+      "examples_ar": [
+        "شو تقصد؟",
+        "ممكن توضح؟",
+        "مو فاهم"
+      ],
+      "examples_en": [
+        "What do you mean?",
+        "Can you clarify?",
+        "I don't understand"
+      ],
+      "response_strategy": "explain_clearly",
+      "requires_knowledge_base": false
+    },
+    {
+      "name": "contradiction",
+      "description": "User contradicting previous statement",
+      "examples_ar": [
+        "لا، مو صح",
+        "بس قلت متوفر",
+        "ليش تقول كذا؟"
+      ],
+      "examples_en": [
+        "No, that's not right",
+        "But you said it's available",
+        "Why are you saying that?"
+      ],
+      "response_strategy": "acknowledge_and_clarify",
+      "requires_knowledge_base": false
+    },
+    {
+      "name": "complaint",
+      "description": "Expressing dissatisfaction or problem",
+      "examples_ar": [
+        "دايم ما عندكم شي",
+        "الخدمة سيئة",
+        "ليش التأخير؟"
+      ],
+      "examples_en": [
+        "You never have anything",
+        "Service is bad",
+        "Why the delay?"
+      ],
+      "response_strategy": "empathetic_response",
+      "requires_knowledge_base": false,
+      "escalation_trigger": true
+    },
+    {
+      "name": "purchase_interest",
+      "description": "Showing interest in buying",
+      "examples_ar": [
+        "أبي أشتري",
+        "كيف أحجز؟",
+        "أبغى أطلب"
+      ],
+      "examples_en": [
+        "I want to buy",
+        "How to reserve?",
+        "I'd like to order"
+      ],
+      "response_strategy": "facilitate_purchase",
+      "requires_knowledge_base": true
+    },
+    {
+      "name": "appreciation",
+      "description": "Thanking or showing appreciation",
+      "examples_ar": [
+        "شكراً",
+        "تسلم",
+        "يعطيك العافية"
+      ],
+      "examples_en": [
+        "Thanks",
+        "Thank you",
+        "Appreciate it"
+      ],
+      "response_strategy": "appreciation_reply",
+      "requires_knowledge_base": false
+    },
+    {
+      "name": "greeting",
+      "description": "Initial greeting",
+      "examples_ar": [
+        "السلام عليكم",
+        "مرحبا",
+        "هلا"
+      ],
+      "examples_en": [
+        "Hello",
+        "Hi",
+        "Hey"
+      ],
+      "response_strategy": "warm_greeting",
+      "requires_knowledge_base": false
+    }
+  ],
+  "response_strategies": {
+    "direct_answer": {
+      "description": "Provide clear, direct answer using knowledge base",
+      "max_length": 300,
+      "should_include_sources": true
+    },
+    "check_inventory": {
+      "description": "Check live stock database and report availability",
+      "max_length": 250,
+      "should_include_branches": true
+    },
+    "use_context": {
+      "description": "Reference previous conversation to answer",
+      "max_length": 200,
+      "context_window": 3
+    },
+    "empathetic_response": {
+      "description": "Show empathy and offer solution",
+      "max_length": 300,
+      "tone": "apologetic_helpful"
+    },
+    "appreciation_reply": {
+      "description": "Brief, warm acknowledgment",
+      "max_length": 100,
+      "tone": "warm"
+    }
+  },
+  "fallback_thresholds": {
+    "high_confidence": 0.8,
+    "medium_confidence": 0.6,
+    "low_confidence": 0.4,
+    "clarification_needed": 0.4
+  }
+}

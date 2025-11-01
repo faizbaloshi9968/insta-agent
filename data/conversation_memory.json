@@ -1,0 +1,4 @@
+{
+  "__comment": "This file will store conversation memory for users to improve improvisation",
+  "__format": "Each key is a user ID with conversation history and patterns"
+}
